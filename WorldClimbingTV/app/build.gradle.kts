@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
@@ -31,7 +33,7 @@ android {
         // secrets (SIGNING_* environment variables); local builds read signing/keystore.properties
         // (git-ignored). Without either, the release APK is built unsigned.
         val signingDir = rootProject.file("../signing")
-        val props = java.util.Properties().apply {
+        val props = Properties().apply {
             val f = signingDir.resolve("keystore.properties")
             if (f.exists()) f.inputStream().use { load(it) }
         }

@@ -61,6 +61,12 @@ The app is free. If you enjoy it, a coffee helps fund new features, fixes and te
 The competition calendar comes from Nico's [ifsc-calendar](https://github.com/sportclimbing/ifsc-calendar).
 You can support his work too: [buymeacoffee.com/nicoswd](https://buymeacoffee.com/nicoswd).
 
+## More climbing apps
+
+<a href="https://play.google.com/store/apps/details?id=com.jkhosting.boulderlog"><img src="https://img.shields.io/badge/BoulderLog-F5A524?style=for-the-badge&logo=googleplay&logoColor=000000" alt="BoulderLog on Google Play" height="32"></a>&nbsp;
+<a href="https://play.google.com/store/apps/details?id=com.jkhosting.BoulderTrain"><img src="https://img.shields.io/badge/BoulderTrain-2DD4BF?style=for-the-badge&logo=googleplay&logoColor=000000" alt="BoulderTrain on Google Play" height="32"></a>&nbsp;
+<a href="https://play.google.com/store/apps/details?id=com.jkhosting.BoulderHang"><img src="https://img.shields.io/badge/BoulderHang-FF5C7A?style=for-the-badge&logo=googleplay&logoColor=000000" alt="BoulderHang on Google Play" height="32"></a>
+
 ## Credits
 
 - Competition calendar: [sportclimbing/ifsc-calendar](https://github.com/sportclimbing/ifsc-calendar) by Nico (nicoswd), MIT License.

@@ -28,18 +28,29 @@
 
 ## Install
 
-1. Download from the [latest release](https://github.com/jk-hosting/WorldClimbingTV/releases/latest):
-   - **WorldClimbingTV-Shield-arm64.apk** for the NVIDIA SHIELD and most Android TV / Google TV devices;
-   - **WorldClimbingTV-arm32.apk** for older 32-bit devices.
-2. Install it with a sideloading app such as *Downloader*, or with adb:
-   `adb install -r WorldClimbingTV-Shield-arm64.apk`
+There are two files on each [release](https://github.com/jk-hosting/WorldClimbingTV/releases/latest):
+**WorldClimbingTV-Shield-arm64.apk** for the NVIDIA SHIELD and most Android TV / Google TV devices,
+and **WorldClimbingTV-arm32.apk** for older 32-bit devices. Pick one way to get it onto the TV:
+
+**With the Downloader app (no computer needed)**
+1. On the TV, install **Downloader** (by AFTVnews) from the Google Play Store.
+2. Allow it to install apps: Settings → Device Preferences → Security & restrictions → Unknown sources → turn on **Downloader**.
+3. Open Downloader and enter this address:
+   `https://github.com/jk-hosting/WorldClimbingTV/releases/latest/download/WorldClimbingTV-Shield-arm64.apk`
+4. When the download finishes, choose **Install**.
+
+**With a USB stick**
+1. Download the APK on your computer and copy it to a USB stick.
+2. Plug the stick into the TV and open it with a file manager app (for example **File Commander** or **FX File Explorer** from the Play Store).
+3. Select the APK, allow the file manager to install unknown apps when asked, then choose **Install**.
+
+**With adb (developer option)**
+1. Turn on Developer options and USB / network debugging on the TV.
+2. From your computer: `adb connect <tv-ip-address>` then `adb install -r WorldClimbingTV-Shield-arm64.apk`
 
 Requires Android TV / Google TV on Android 8.0 or newer. New releases install over the previous one,
 keeping your progress. Each release lists SHA-256 checksums and the signing certificate fingerprint,
 so you can check a download.
-
-Optional, for the smoothest first launch after installing: open the app once, then run
-`adb shell cmd package compile -f -m speed-profile com.jk.worldclimbingtv`
 
 ## Support
 

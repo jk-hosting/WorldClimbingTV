@@ -47,11 +47,28 @@ jobs:
       # masked in the logs. Forks have no access to these secrets.
       - name: Signing key
         env:
+          # Either one secret, WORLDCLIMBINGTV, holding all four as KEY=value lines, or four
+          # separate secrets with those names.
+          WORLDCLIMBINGTV: ${{ secrets.WORLDCLIMBINGTV }}
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
+          if [ -n "$WORLDCLIMBINGTV" ]; then
+            while IFS= read -r line || [ -n "$line" ]; do
+              line="${line%$'\r'}"
+              value="${line#*=}"
+              value="$(printf '%s' "$value" | tr -d '[:space:]')"
+              case "$line" in
+                KEYSTORE_BASE64=*) KEYSTORE_BASE64="$value" ;;
+                KEYSTORE_PASSWORD=*) KEYSTORE_PASSWORD="$value" ;;
+                KEY_ALIAS=*) KEY_ALIAS="$value" ;;
+                KEY_PASSWORD=*) KEY_PASSWORD="$value" ;;
+              esac
+            done <<< "$WORLDCLIMBINGTV"
+          fi
+          for v in "$KEYSTORE_PASSWORD" "$KEY_PASSWORD"; do [ -n "$v" ] && echo "::add-mask::$v"; done
           if [ -n "$KEYSTORE_BASE64" ]; then
             echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.keystore"
             {
@@ -61,7 +78,7 @@ jobs:
               echo "SIGNING_KEY_PASSWORD=$KEY_PASSWORD"
             } >> "$GITHUB_ENV"
           else
-            echo "::error::Release signing key missing: add the KEYSTORE_BASE64, KEYSTORE_PASSWORD, KEY_ALIAS and KEY_PASSWORD repository secrets."
+            echo "::error::Release signing key missing: add the WORLDCLIMBINGTV repository secret (or KEYSTORE_BASE64, KEYSTORE_PASSWORD, KEY_ALIAS and KEY_PASSWORD)."
             exit 1
           fi
 

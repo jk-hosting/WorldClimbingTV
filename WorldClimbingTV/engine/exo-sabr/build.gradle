@@ -1,0 +1,43 @@
+// Groovy (not .kts): the protobuf plugin's Android proto source set is simplest to reach here.
+plugins {
+    id 'com.android.library'
+    id 'com.google.protobuf'
+}
+
+def src = new File(rootProject.ext.engineSrc, 'exoplayer-amzn-2.10.6/library/sabr/src/main')
+def protobufVersion = rootProject.ext.protobufVersion
+
+android {
+    namespace 'com.google.android.exoplayer2.source.sabr'
+    sourceSets {
+        main {
+            java.srcDir new File(src, 'java')
+            proto.srcDir new File(src, 'proto')
+        }
+    }
+}
+
+dependencies {
+    implementation project(':engine:exo-core')
+    implementation project(':engine:mediaserviceinterfaces')
+    implementation project(':engine:sharedutils')
+    implementation project(':engine:youtubeapi')
+    implementation 'androidx.annotation:annotation:1.1.0'
+    implementation "com.google.protobuf:protobuf-javalite:$protobufVersion"
+    compileOnly "org.checkerframework:checker-qual:${rootProject.ext.checkerVersion}"
+}
+
+protobuf {
+    protoc {
+        artifact = "com.google.protobuf:protoc:$protobufVersion"
+    }
+    generateProtoTasks {
+        all().configureEach { task ->
+            task.builtins {
+                java {
+                    option 'lite'
+                }
+            }
+        }
+    }
+}

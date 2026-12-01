@@ -1,0 +1,4 @@
+[submodule "SmartTube"]
+	path = SmartTube
+	url = https://github.com/yuliskov/SmartTube.git
+	shallow = true

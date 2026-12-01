@@ -1,0 +1,134 @@
+# Manual build + GitHub Release of World Climbing TV: Actions tab → Build WorldClimbingTV → Run workflow.
+# Mirrors build_apk.sh: JDK 17 + Gradle 8.2.1. The release key comes from repository secrets
+# (KEYSTORE_BASE64, KEYSTORE_PASSWORD, KEY_ALIAS, KEY_PASSWORD), never from the repo.
+# The APKs go to a Release (tag tv-<date>-<run>), not to Actions storage, so nothing counts
+# against the storage quota. Notes = optional text + commits since the previous tv-* release.
+name: Build WorldClimbingTV
+
+on:
+  workflow_dispatch:
+    inputs:
+      notes:
+        description: Release notes (optional; the commit list is added automatically)
+        required: false
+        type: string
+
+jobs:
+  build:
+    # Main only: a run started on any other branch is skipped.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # create the tag + Release
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # full history + tags, for the changelog
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      # The project has no Gradle wrapper; pin the Gradle the local script uses.
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.2.1'
+
+      # SmartTube engine: the submodule plus its own two submodules (not MediaServiceCore's
+      # nested copy of SharedModules, which SmartTube doesn't use). Fetched after setup-gradle:
+      # its wrapper check would reject SmartTube's own (unused) gradle-wrapper.jar files.
+      - name: Fetch SmartTube engine
+        run: |
+          git submodule update --init --depth 1 SmartTube
+          git -C SmartTube submodule update --init --depth 1 MediaServiceCore SharedModules
+
+      # The key is decoded into the runner's temp folder for this run only. Secret values stay
+      # masked in the logs. Forks have no access to these secrets.
+      - name: Signing key
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.keystore"
+            {
+              echo "SIGNING_STORE_FILE=$RUNNER_TEMP/release.keystore"
+              echo "SIGNING_STORE_PASSWORD=$KEYSTORE_PASSWORD"
+              echo "SIGNING_KEY_ALIAS=$KEY_ALIAS"
+              echo "SIGNING_KEY_PASSWORD=$KEY_PASSWORD"
+            } >> "$GITHUB_ENV"
+          else
+            echo "::error::Release signing key missing: add the KEYSTORE_BASE64, KEYSTORE_PASSWORD, KEY_ALIAS and KEY_PASSWORD repository secrets."
+            exit 1
+          fi
+
+      - name: Build
+        working-directory: WorldClimbingTV
+        run: gradle assembleRelease
+
+      # Outputs land in /tmp/WorldClimbingTVBuild (see WorldClimbingTV/build.gradle.kts).
+      - name: Collect APKs
+        run: |
+          mkdir -p apks
+          cp /tmp/WorldClimbingTVBuild/app/outputs/apk/release/app-arm64-v8a-release.apk apks/WorldClimbingTV-Shield-arm64.apk
+          cp /tmp/WorldClimbingTVBuild/app/outputs/apk/release/app-armeabi-v7a-release.apk apks/WorldClimbingTV-arm32.apk
+          rm -f "$RUNNER_TEMP/release.keystore"
+
+      # Published with the release so anyone can check a download: file checksums and the
+      # certificate every release is signed with.
+      - name: Checksums and certificate
+        run: |
+          apksigner=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
+          cert=$("$apksigner" verify --print-certs apks/WorldClimbingTV-Shield-arm64.apk | sed -n 's/.*certificate SHA-256 digest: //p' | head -1)
+          [ -n "$cert" ] || { echo "::error::Release APK is not signed."; exit 1; }
+          echo "CERT_SHA256=$cert" >> "$GITHUB_ENV"
+          (cd apks && sha256sum *.apk) > "$RUNNER_TEMP/sha256.txt"
+
+      # Typed notes first, then every commit touching the app since the last tv-* release
+      # (first release: the latest 30). The input goes through env, never inlined into the script.
+      - name: Write changelog
+        env:
+          NOTES: ${{ inputs.notes }}
+        run: |
+          paths="WorldClimbingTV SmartTube build_apk.sh"
+          prev=$(git describe --tags --abbrev=0 --match 'tv-*' 2>/dev/null || true)
+          if [ -n "$prev" ]; then
+            heading="Changes since $prev"
+            changes=$(git log --no-merges --pretty='- %s (%h)' "$prev..HEAD" -- $paths)
+          else
+            heading="Recent changes"
+            changes=$(git log --no-merges --pretty='- %s (%h)' -n 30 -- $paths)
+          fi
+          {
+            if [ -n "$NOTES" ]; then printf '%s\n\n' "$NOTES"; fi
+            echo "### $heading"
+            if [ -n "$changes" ]; then echo "$changes"; else echo "- No app changes."; fi
+            echo
+            echo "### Install"
+            echo "- NVIDIA SHIELD and most Android TV / Google TV devices: **WorldClimbingTV-Shield-arm64.apk**"
+            echo "- Older 32-bit devices: **WorldClimbingTV-arm32.apk**"
+            echo
+            echo "### Verify"
+            echo '```'
+            cat "$RUNNER_TEMP/sha256.txt"
+            echo '```'
+            echo "Signing certificate SHA-256: \`$CERT_SHA256\`"
+            echo
+            echo "Built from ${GITHUB_SHA::7}. Unofficial app, not affiliated with World Climbing (IFSC), YouTube or Google."
+            echo
+            echo "Enjoying it? [Buy me a coffee](https://buymeacoffee.com/JKHosting) · Support the calendar it uses: [buymeacoffee.com/nicoswd](https://buymeacoffee.com/nicoswd)"
+          } > "$RUNNER_TEMP/notes.md"
+
+      - name: Publish Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          day=$(date -u +%Y.%m.%d)
+          gh release create "tv-$day-$GITHUB_RUN_NUMBER" apks/*.apk \
+            --target "$GITHUB_SHA" \
+            --title "World Climbing TV $day #$GITHUB_RUN_NUMBER" \
+            --notes-file "$RUNNER_TEMP/notes.md"

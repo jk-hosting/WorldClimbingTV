@@ -1,0 +1,78 @@
+<p align="center">
+  <img src="WorldClimbingTV/app/src/main/res/drawable-xhdpi/banner_tv.png" alt="World Climbing TV" width="480">
+</p>
+
+<p align="center">
+  An unofficial Android TV app for watching climbing competitions: every World Cup, World
+  Championship and Games stream, live and on replay, in one clean, remote-friendly place on the big screen.
+</p>
+
+<p align="center">
+  <a href="https://github.com/jk-hosting/WorldClimbingTV/releases/latest"><img src="https://img.shields.io/github/v/release/jk-hosting/WorldClimbingTV?style=for-the-badge&label=Download&color=7EA6FF" alt="Download the latest release" height="32"></a>&nbsp;
+  <a href="https://buymeacoffee.com/JKHosting"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Buy Me a Coffee" height="32"></a>
+</p>
+
+> **Unofficial.** Not affiliated with, endorsed or sponsored by World Climbing (IFSC), YouTube or
+> Google. Streams play from World Climbing's own YouTube channel; competition names, broadcasts and
+> footage belong to their owners.
+
+## Features
+
+- **Home**: live now, continue watching, up next and the season's events, with a pulsing LIVE button when a round is on.
+- **Seasons**: every season since 2020, filtered by Boulder, Lead, Speed or Para and grouped by series (World Climbing Series, Para Series, each Games).
+- **Events**: one row per competition day, with a sharp backdrop from the event's streams.
+- **Player**: scrubbing with preview thumbnails, quality, audio language (English by default), captions, speed, resume, "Start over", up-next countdown.
+- **Smooth on modest hardware**: VP9 up to 4K60, frame-rate matching (50 fps broadcasts at 50 Hz), a large buffer, quick recovery from stalls.
+- **D-pad first**: full remote control, sensible Back behaviour everywhere.
+- **Private**: no ads, no tracking, no accounts.
+
+## Install
+
+1. Download from the [latest release](https://github.com/jk-hosting/WorldClimbingTV/releases/latest):
+   - **WorldClimbingTV-Shield-arm64.apk** for the NVIDIA SHIELD and most Android TV / Google TV devices;
+   - **WorldClimbingTV-arm32.apk** for older 32-bit devices.
+2. Install it with a sideloading app such as *Downloader*, or with adb:
+   `adb install -r WorldClimbingTV-Shield-arm64.apk`
+
+Requires Android TV / Google TV on Android 8.0 or newer. New releases install over the previous one,
+keeping your progress. Each release lists SHA-256 checksums and the signing certificate fingerprint,
+so you can check a download.
+
+Optional, for the smoothest first launch after installing: open the app once, then run
+`adb shell cmd package compile -f -m speed-profile com.jk.worldclimbingtv`
+
+## Support
+
+The app is free. If you enjoy it, a coffee helps fund new features, fixes and testing on real TVs:
+
+<a href="https://buymeacoffee.com/JKHosting"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Buy Me a Coffee" height="32"></a>
+
+The competition calendar comes from Nico's [ifsc-calendar](https://github.com/sportclimbing/ifsc-calendar).
+You can support his work too: [buymeacoffee.com/nicoswd](https://buymeacoffee.com/nicoswd).
+
+## Credits
+
+- Competition calendar: [sportclimbing/ifsc-calendar](https://github.com/sportclimbing/ifsc-calendar) by Nico (nicoswd), MIT License.
+- Playback engine: [SmartTube](https://github.com/yuliskov/SmartTube) by Yuriy Liskov (yuliskov), MIT License, used unmodified as a git submodule.
+- ExoPlayer, Jetpack Compose and Compose for TV, Kotlin, OkHttp, Retrofit, Gson, RxJava, Inter and others: see [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt). The app's Info screen lists them too.
+
+## Building
+
+JDK 17, Android SDK 34 and Gradle 8.2.1. `setup_build_env.sh` fetches the SmartTube engine and the
+toolchain; `build_apk.sh` builds the release APKs.
+
+Builds are unsigned unless you provide your own key in `signing/keystore.properties` (git-ignored):
+
+```properties
+storeFile=release.keystore
+storePassword=...
+keyAlias=...
+keyPassword=...
+```
+
+Official releases are built by the *Build WorldClimbingTV* GitHub Actions workflow, which signs with
+a key kept in repository secrets.
+
+## License
+
+[MIT](LICENSE). Third-party components keep their own licences; see [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).

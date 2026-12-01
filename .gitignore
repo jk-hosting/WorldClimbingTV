@@ -1,0 +1,29 @@
+# Gradle / Android build artifacts
+.gradle/
+build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+.cxx/
+.externalNativeBuild/
+
+# Local machine config: SDK path, signing keys, secrets
+local.properties
+keystore.properties
+*.keystore
+*.jks
+# Release signing: the key lives in GitHub Actions secrets and, for local builds, in
+# signing/keystore.properties + its keystore file - never in the repo.
+signing/
+
+# IDE
+.idea/
+*.iml
+.kotlin/
+
+# Logs & OS cruft
+*.log
+.DS_Store
+Thumbs.db

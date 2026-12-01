@@ -1,0 +1,88 @@
+Third-party software and data in World Climbing TV
+==================================================
+
+World Climbing TV is MIT-licensed (see LICENSE). It is built on the work below; each part keeps
+its own licence. Full licence texts: MIT and BSD texts are reproduced below or in the linked
+source; Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0 ; Eclipse Public
+License 1.0: https://www.eclipse.org/legal/epl-v10.html ; SIL Open Font License 1.1:
+https://openfontlicense.org (also shipped in the app as assets/fonts/Inter-LICENSE.txt).
+
+Data
+----
+- Competition calendar: sportclimbing/ifsc-calendar and sportclimbing/web, by Nico (nicoswd).
+  MIT License, Copyright (c) 2024 sportclimbing. https://github.com/sportclimbing/ifsc-calendar
+  Bundled seasons: WorldClimbingTV/app/src/main/assets/seasons (licence alongside).
+- Broadcasts are played from World Climbing's own YouTube channel. They, the competition names
+  and footage belong to their owners. This app is unofficial and not affiliated with, endorsed
+  or sponsored by World Climbing (IFSC), YouTube or Google.
+
+Playback engine (git submodule SmartTube, used unmodified)
+---------------------------------------------------------
+- SmartTube, MediaServiceCore, SharedModules - MIT License, Copyright (c) 2020-present yuliskov.
+  https://github.com/yuliskov/SmartTube
+- ExoPlayer (Amazon port 2.10.6, SmartTube's fork) - Apache License 2.0, Copyright Google LLC.
+- J2V8 - Eclipse Public License 1.0, Copyright EclipseSource. Source:
+  https://github.com/eclipsesource/J2V8 (SmartTube/SharedModules/j2v8).
+- Apache Commons IO - Apache License 2.0, The Apache Software Foundation.
+- OkHttp, Okio, Retrofit - Apache License 2.0, Square, Inc.
+- Gson, Protocol Buffers (BSD 3-Clause) - Google LLC.
+- RxJava, RxAndroid - Apache License 2.0, RxJava Contributors.
+- JsonPath (Apache License 2.0, Jayway) and json-smart (Apache License 2.0, netplex).
+- Cronet - BSD 3-Clause License, The Chromium Authors.
+- dnsjava - BSD 3-Clause License, Brian Wellington and contributors.
+
+App
+---
+- AndroidX, Jetpack Compose, Compose for TV, Navigation, ProfileInstaller - Apache License 2.0,
+  The Android Open Source Project / Google LLC.
+- Kotlin standard library, kotlinx.coroutines - Apache License 2.0, JetBrains s.r.o.
+- Inter typeface (Latin subset) - SIL Open Font License 1.1, The Inter Project Authors.
+- QR Code generator (io.nayuki:qrcodegen) - MIT License, Copyright (c) Project Nayuki.
+
+MIT License text (SmartTube, MediaServiceCore, SharedModules)
+-------------------------------------------------------------
+MIT License
+
+Copyright (c) 2020-present yuliskov
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+MIT License text (sportclimbing calendar data)
+----------------------------------------------
+MIT License
+
+Copyright (c) 2024 sportclimbing
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

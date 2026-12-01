@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Line-art peaks and a hold, inside the 66dp adaptive-icon safe zone. Same mark as ic_mark. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M31,68 L47,45 L56,56 L63,48 L77,68"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="6.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M64,36.5 m-4.3,0 a4.3,4.3 0,1 0,8.6 0 a4.3,4.3 0,1 0,-8.6 0" />
+</vector>

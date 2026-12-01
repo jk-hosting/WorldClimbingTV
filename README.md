@@ -26,6 +26,23 @@
 - **D-pad first**: full remote control, sensible Back behaviour everywhere.
 - **Private**: no ads, no tracking, no accounts.
 
+## Region availability
+
+The app plays streams from World Climbing's YouTube channel. World Climbing geo-blocks the
+semi-finals and finals in countries where a TV broadcaster holds the rights. Coverage changes from
+event to event, but it usually looks like this:
+
+- **Plays on YouTube**: North America, Oceania, most of Asia, Central and South America, and Africa
+  at some events.
+- **Blocked**: Europe (Eurosport / discovery+ / HBO Max), mainland China (Bilibili),
+  Chinese Taipei (ELTA), Brazil (Globo), Mexico (TV Azteca), and sometimes the host country
+  (for example Switzerland for Bern, SRF / RTS).
+
+In a blocked country the player shows **"Not available in your region"**. To watch from there, the TV
+needs a VPN connected to a country where YouTube carries the stream, such as the **United States**,
+Canada or Australia. Each event's *Where to watch* page on [worldclimbing.com](https://www.worldclimbing.com)
+lists that event's broadcasters. Using a VPN is your own choice and may conflict with YouTube's terms.
+
 ## Install
 
 There are two files on each [release](https://github.com/jk-hosting/WorldClimbingTV/releases/latest):

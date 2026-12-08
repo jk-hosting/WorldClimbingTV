@@ -21,7 +21,7 @@ import com.google.android.exoplayer2.mediacodec.MediaCodecInfo
 import com.google.android.exoplayer2.mediacodec.MediaCodecSelector
 import com.google.android.exoplayer2.source.TrackGroupArray
 import com.google.android.exoplayer2.source.sabr.manifest.SabrManifest
-import com.google.android.exoplayer2.source.sabr.parser.exceptions.SabrPoTokenError
+import com.google.android.exoplayer2.source.sabr.parser.exceptions.PoTokenError
 import com.google.android.exoplayer2.source.sabr.parser.exceptions.SabrReloadPlayerError
 import com.google.android.exoplayer2.trackselection.AdaptiveTrackSelection
 import com.google.android.exoplayer2.trackselection.DefaultTrackSelector
@@ -213,7 +213,7 @@ class PlaybackController(private val context: Context, private val scope: Corout
         when {
             reload != null -> service.reloadPlayerResponse(id, reload.reloadPlaybackToken)
             error.causes().any {
-                it is SabrPoTokenError || (it is HttpDataSource.InvalidResponseCodeException && it.responseCode == 403)
+                it is PoTokenError || (it is HttpDataSource.InvalidResponseCodeException && it.responseCode == 403)
             } -> service.switchNextClient()
             else -> service.invalidateFormatCache()
         }

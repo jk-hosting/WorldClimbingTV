@@ -14,7 +14,7 @@ import com.google.android.exoplayer2.source.sabr.DefaultSabrChunkSource
 import com.google.android.exoplayer2.source.sabr.SabrMediaSource
 import com.google.android.exoplayer2.source.sabr.manifest.SabrManifestParser
 import com.google.android.exoplayer2.source.sabr.parser.exceptions.SabrBackoffError
-import com.google.android.exoplayer2.source.sabr.parser.exceptions.SabrPoTokenError
+import com.google.android.exoplayer2.source.sabr.parser.exceptions.PoTokenError
 import com.google.android.exoplayer2.source.sabr.parser.exceptions.SabrReloadPlayerError
 import com.google.android.exoplayer2.upstream.DataSource
 import com.google.android.exoplayer2.upstream.DefaultDataSourceFactory
@@ -178,7 +178,7 @@ class SabrLoadErrorPolicy : DashLoadErrorPolicy() {
     ): Long {
         if (exception.message?.contains("Wait 5 sec") == true) return 5_000
         val cause = exception.cause
-        if (cause is SabrReloadPlayerError || cause is SabrBackoffError || cause is SabrPoTokenError) {
+        if (cause is SabrReloadPlayerError || cause is SabrBackoffError || cause is PoTokenError) {
             return C.TIME_UNSET
         }
         return super.getRetryDelayMsFor(dataType, loadDurationMs, exception, errorCount)

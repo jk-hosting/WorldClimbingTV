@@ -24,7 +24,7 @@
 - **Player**: scrubbing with preview thumbnails, quality, audio language (English by default), captions, speed, resume, "Start over", up-next countdown.
 - **Smooth on modest hardware**: VP9 up to 4K60, frame-rate matching (50 fps broadcasts at 50 Hz), a large buffer, quick recovery from stalls.
 - **D-pad first**: full remote control, sensible Back behaviour everywhere.
-- **Private**: no ads, no tracking, no accounts.
+- **Private**: no ads, no tracking. Signing in to YouTube is optional, only for networks YouTube flags as bots.
 
 ## Region availability
 
@@ -42,6 +42,19 @@ In a blocked country the player shows **"Not available in your region"**. To wat
 needs a VPN connected to a country where YouTube carries the stream, such as the **United States**,
 Canada or Australia. Each event's *Where to watch* page on [worldclimbing.com](https://www.worldclimbing.com)
 lists that event's broadcasters. Using a VPN is your own choice and may conflict with YouTube's terms.
+
+### "Sign in to confirm you're not a bot"
+
+YouTube refuses some networks it doesn't trust, VPN servers especially, and the player shows
+**"YouTube wants a sign-in"**. Either:
+
+- switch the VPN to a different server, or
+- sign in: on the **Info** screen press Up to reach **YouTube account**, choose **Sign in**, and enter
+  the code at [yt.be/activate](https://yt.be/activate) on your phone (or scan the QR code). Then
+  choose **Try again** on the video.
+
+Signing in is optional and only needed on a flagged network. The account stays on the TV and is only
+sent to YouTube; sign out from the Info screen at any time.
 
 ## Install
 

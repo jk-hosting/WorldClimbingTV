@@ -287,6 +287,7 @@ class PlaybackController(private val context: Context, private val scope: Corout
                 is StreamResolver.Result.Unplayable -> status = Status.Failed(
                     result.message,
                     when {
+                        BOT_WORDS.any { result.message.contains(it, ignoreCase = true) } -> FailKind.BotCheck
                         REGION_WORDS.any { result.message.contains(it, ignoreCase = true) } -> FailKind.Region
                         result.message.startsWith("YouTube didn't answer") ->
                             if (Net.isOnline(context)) FailKind.Error else FailKind.Offline
@@ -508,6 +509,8 @@ class PlaybackController(private val context: Context, private val scope: Corout
         const val DEFAULT_AUDIO_LANGUAGE = "en"
         const val PREF_BUFFER = "buffer"
         val REGION_WORDS = listOf("country", "region", "location")
+        /** YouTube's "Sign in to confirm you're not a bot": it won't serve this network anonymously. */
+        val BOT_WORDS = listOf("not a bot")
         const val PREF_BITRATE = "bitrate"
         /** First-ever start: assume a fast line (about 1080p60 VP9); the meter corrects it. */
         const val INITIAL_BITRATE = 12_000_000L
@@ -628,4 +631,4 @@ data class AudioLanguage(val code: String, val region: String?, val kind: String
 }
 
 /** Why playback failed, for the error panel. */
-enum class FailKind { Offline, Region, Unavailable, Error }
+enum class FailKind { Offline, Region, BotCheck, Unavailable, Error }

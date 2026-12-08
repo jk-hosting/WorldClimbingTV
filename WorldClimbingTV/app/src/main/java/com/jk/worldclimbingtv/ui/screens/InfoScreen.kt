@@ -24,6 +24,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -44,17 +45,25 @@ import androidx.compose.ui.input.key.key
 import androidx.compose.ui.input.key.onPreviewKeyEvent
 import androidx.compose.ui.input.key.type
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.compose.ui.window.Dialog
+import androidx.compose.ui.window.DialogProperties
 import androidx.tv.material3.ExperimentalTvMaterial3Api
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
 import com.jk.worldclimbingtv.BuildConfig
+import com.jk.worldclimbingtv.playback.YouTubeSignIn
+import com.jk.worldclimbingtv.ui.components.HeroButton
+import com.jk.worldclimbingtv.ui.components.Spinner
 import com.jk.worldclimbingtv.ui.components.Wordmark
 import com.jk.worldclimbingtv.ui.theme.Accent
 import com.jk.worldclimbingtv.ui.theme.Layout
 import com.jk.worldclimbingtv.ui.theme.Muted
 import com.jk.worldclimbingtv.ui.theme.Silver
 import io.nayuki.qrcodegen.QrCode
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
 private const val SUPPORT_URL = "https://buymeacoffee.com/JKHosting"
@@ -86,7 +95,7 @@ private val Credits = listOf(
 /**
  * Info: what the app is, that it is unofficial, where everything comes from (with licences) and
  * how to support it. Links are QR codes (TVs rarely have a browser). Up / Down scroll the text;
- * Back returns home.
+ * Up at the top of it reaches the optional YouTube sign-in above. Back returns home.
  */
 @OptIn(ExperimentalTvMaterial3Api::class)
 @Composable
@@ -96,6 +105,23 @@ fun InfoScreen() {
     val textFocus = remember { FocusRequester() }
     var focused by remember { mutableStateOf(false) }
     LaunchedEffect(Unit) { runCatching { textFocus.requestFocus() } }
+
+    val signIn by YouTubeSignIn.state.collectAsState()
+    LaunchedEffect(Unit) { YouTubeSignIn.refresh() }
+    val signingIn = signIn is YouTubeSignIn.State.Starting ||
+        signIn is YouTubeSignIn.State.WaitingForCode ||
+        signIn is YouTubeSignIn.State.Failed
+    val signedIn = signIn is YouTubeSignIn.State.SignedIn
+    // After Sign in / Sign out the button is a different one: keep the focus on it.
+    val accountFocus = remember { FocusRequester() }
+    var accountTouched by remember { mutableStateOf(false) }
+    LaunchedEffect(signedIn, signingIn) {
+        if (accountTouched && !signingIn) {
+            delay(50)
+            runCatching { accountFocus.requestFocus() }
+        }
+    }
+    if (signingIn) SignInDialog(signIn)
 
     Column(Modifier.fillMaxSize().background(Color.Black)) {
         Row(
@@ -116,57 +142,75 @@ fun InfoScreen() {
             Modifier.fillMaxSize().padding(start = Layout.Side, end = Layout.Side, top = 8.dp, bottom = 24.dp),
             horizontalArrangement = Arrangement.spacedBy(32.dp),
         ) {
-            // About, disclaimer and credits: one focusable column that Up / Down scroll.
-            Column(
-                Modifier
-                    .weight(1f)
-                    .fillMaxHeight()
-                    .clip(RoundedCornerShape(14.dp))
-                    .border(
-                        BorderStroke(2.dp, if (focused) Accent.copy(alpha = 0.5f) else Color.Transparent),
-                        RoundedCornerShape(14.dp),
-                    )
-                    .focusRequester(textFocus)
-                    .onFocusChanged { focused = it.isFocused }
-                    .onPreviewKeyEvent { e ->
-                        if (e.type != KeyEventType.KeyDown) return@onPreviewKeyEvent false
-                        val step = when (e.key) {
-                            Key.DirectionDown -> 220f
-                            Key.DirectionUp -> -220f
-                            else -> return@onPreviewKeyEvent false
+            Column(Modifier.weight(1f).fillMaxHeight()) {
+                AccountRow(
+                    signIn,
+                    focusRequester = accountFocus,
+                    onSignIn = { accountTouched = true; YouTubeSignIn.start() },
+                    onSignOut = { accountTouched = true; YouTubeSignIn.signOut() },
+                )
+                Spacer(Modifier.height(12.dp))
+                // About, disclaimer and credits: one focusable column that Up / Down scroll.
+                Column(
+                    Modifier
+                        .weight(1f)
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(14.dp))
+                        .border(
+                            BorderStroke(2.dp, if (focused) Accent.copy(alpha = 0.5f) else Color.Transparent),
+                            RoundedCornerShape(14.dp),
+                        )
+                        .focusRequester(textFocus)
+                        .onFocusChanged { focused = it.isFocused }
+                        .onPreviewKeyEvent { e ->
+                            if (e.type != KeyEventType.KeyDown) return@onPreviewKeyEvent false
+                            val step = when (e.key) {
+                                Key.DirectionDown -> 220f
+                                // At the top, Up leaves the text for the account row above.
+                                Key.DirectionUp -> if (scroll.value == 0) return@onPreviewKeyEvent false else -220f
+                                else -> return@onPreviewKeyEvent false
+                            }
+                            scope.launch { scroll.animateScrollBy(step, tween(180)) }
+                            true
                         }
-                        scope.launch { scroll.animateScrollBy(step, tween(180)) }
-                        true
-                    }
-                    .focusable()
-                    .verticalScroll(scroll)
-                    .padding(horizontal = 18.dp, vertical = 14.dp),
-                verticalArrangement = Arrangement.spacedBy(6.dp),
-            ) {
-                Section("World Climbing TV")
-                Body("Version ${BuildConfig.VERSION_NAME}")
-                Body(
-                    "A free, open-source Android TV app for watching climbing competitions: live rounds " +
-                        "and every replay, by season and discipline. No ads, no tracking, no accounts."
-                )
+                        .focusable()
+                        .verticalScroll(scroll)
+                        .padding(horizontal = 18.dp, vertical = 14.dp),
+                    verticalArrangement = Arrangement.spacedBy(6.dp),
+                ) {
+                    Section("World Climbing TV")
+                    Body("Version ${BuildConfig.VERSION_NAME}")
+                    Body(
+                        "A free, open-source Android TV app for watching climbing competitions: live rounds " +
+                            "and every replay, by season and discipline. No ads, no tracking. Signing in to YouTube is optional."
+                    )
 
-                Section("Unofficial")
-                Body(
-                    "This app is not affiliated with, endorsed or sponsored by World Climbing (IFSC), " +
-                        "YouTube or Google. Competition names, broadcasts and footage belong to their owners. " +
-                        "Streams play from World Climbing's own YouTube channel."
-                )
+                    Section("YouTube account")
+                    Body(
+                        "Some networks, VPN servers especially, get YouTube's \"Sign in to confirm you're not a bot\" " +
+                            "instead of the stream. Signing in gets past it: the TV shows a code that you approve on " +
+                            "your phone, the same way as the YouTube app. The account stays on this TV and is only " +
+                            "sent to YouTube. Sign out above at any time."
+                    )
 
-                Section("Built with")
-                Credits.forEach { c ->
-                    Column(Modifier.padding(top = 4.dp)) {
-                        Text(c.name, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold, color = Color.White)
-                        Text(c.detail, style = MaterialTheme.typography.bodySmall, color = Silver)
-                        Text(c.license, style = MaterialTheme.typography.labelSmall, color = Muted)
+                    Section("Unofficial")
+                    Body(
+                        "This app is not affiliated with, endorsed or sponsored by World Climbing (IFSC), " +
+                            "YouTube or Google. Competition names, broadcasts and footage belong to their owners. " +
+                            "Streams play from World Climbing's own YouTube channel."
+                    )
+
+                    Section("Built with")
+                    Credits.forEach { c ->
+                        Column(Modifier.padding(top = 4.dp)) {
+                            Text(c.name, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold, color = Color.White)
+                            Text(c.detail, style = MaterialTheme.typography.bodySmall, color = Silver)
+                            Text(c.license, style = MaterialTheme.typography.labelSmall, color = Muted)
+                        }
                     }
+                    Spacer(Modifier.height(8.dp))
+                    Body("Full licence texts are included with the source code.")
                 }
-                Spacer(Modifier.height(8.dp))
-                Body("Full licence texts are included with the source code.")
             }
 
             // Support and source: QR codes for the phone camera.
@@ -195,6 +239,146 @@ fun InfoScreen() {
                 }
             }
         }
+    }
+}
+
+/** Optional YouTube sign-in: who is signed in, and a Sign in / Sign out button. */
+@OptIn(ExperimentalTvMaterial3Api::class)
+@Composable
+private fun AccountRow(
+    state: YouTubeSignIn.State,
+    focusRequester: FocusRequester,
+    onSignIn: () -> Unit,
+    onSignOut: () -> Unit,
+) {
+    val account = state as? YouTubeSignIn.State.SignedIn
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(14.dp))
+            .background(Color(0xFF121419))
+            .padding(horizontal = 18.dp, vertical = 12.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Column(Modifier.weight(1f)) {
+            Text("YouTube account", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = Color.White)
+            val who = listOfNotNull(account?.name, account?.email?.let { "($it)" }).joinToString(" ")
+            Text(
+                when {
+                    account == null -> "Optional. Gets past YouTube's \"confirm you're not a bot\" check."
+                    who.isEmpty() -> "Signed in"
+                    else -> "Signed in as $who"
+                },
+                style = MaterialTheme.typography.bodySmall,
+                color = Silver,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+            )
+        }
+        Spacer(Modifier.width(16.dp))
+        if (account != null) {
+            HeroButton("Sign out", primary = false, onClick = onSignOut, focusRequester = focusRequester, compact = true)
+        } else {
+            HeroButton("Sign in", primary = true, onClick = onSignIn, focusRequester = focusRequester, compact = true)
+        }
+    }
+}
+
+/**
+ * The code to approve at yt.be/activate (or by QR code), while the engine waits for it. Closes by
+ * itself once the account is approved; Back or Cancel stops waiting.
+ */
+@OptIn(ExperimentalTvMaterial3Api::class)
+@Composable
+private fun SignInDialog(state: YouTubeSignIn.State) {
+    val first = remember { FocusRequester() }
+    val failed = state as? YouTubeSignIn.State.Failed
+    val waiting = state as? YouTubeSignIn.State.WaitingForCode
+    Dialog(onDismissRequest = { YouTubeSignIn.cancel() }, properties = DialogProperties(usePlatformDefaultWidth = false)) {
+        LaunchedEffect(failed != null) {
+            delay(50)
+            runCatching { first.requestFocus() }
+        }
+        Row(
+            Modifier
+                .width(720.dp)
+                .clip(RoundedCornerShape(16.dp))
+                .background(Color(0xF2121418))
+                .padding(28.dp),
+            horizontalArrangement = Arrangement.spacedBy(28.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                Text("Sign in to YouTube", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, color = Color.White)
+                when {
+                    waiting != null -> {
+                        Text(
+                            "On your phone or computer, go to",
+                            modifier = Modifier.padding(top = 12.dp),
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = Silver,
+                        )
+                        Text(YouTubeSignIn.ACTIVATE_URL, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold, color = Accent)
+                        Text(
+                            "and enter this code:",
+                            modifier = Modifier.padding(top = 8.dp),
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = Silver,
+                        )
+                        Text(
+                            waiting.code,
+                            style = MaterialTheme.typography.displaySmall,
+                            fontWeight = FontWeight.Bold,
+                            color = Color.White,
+                            letterSpacing = 2.sp,
+                        )
+                        WaitingLine("Waiting for you to approve it on your phone…")
+                    }
+                    failed != null -> Text(
+                        failed.message,
+                        modifier = Modifier.padding(top = 12.dp),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = Silver,
+                    )
+                    else -> WaitingLine("Getting a code from YouTube…")
+                }
+                Text(
+                    "The account stays on this TV and is only sent to YouTube. Sign out on the Info screen at any time.",
+                    modifier = Modifier.padding(top = 12.dp),
+                    style = MaterialTheme.typography.labelSmall,
+                    color = Muted,
+                )
+                Row(Modifier.padding(top = 16.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    if (failed != null) {
+                        HeroButton("Try again", primary = true, onClick = { YouTubeSignIn.start() }, focusRequester = first)
+                        HeroButton("Close", primary = false, onClick = { YouTubeSignIn.cancel() })
+                    } else {
+                        HeroButton("Cancel", primary = false, onClick = { YouTubeSignIn.cancel() }, focusRequester = first)
+                    }
+                }
+            }
+            if (waiting != null) {
+                Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                    QrImage(YouTubeSignIn.qrUrl(waiting.code), Modifier.size(180.dp))
+                    Text(
+                        "Or scan with your phone camera",
+                        modifier = Modifier.padding(top = 8.dp),
+                        style = MaterialTheme.typography.labelSmall,
+                        color = Muted,
+                    )
+                }
+            }
+        }
+    }
+}
+
+@OptIn(ExperimentalTvMaterial3Api::class)
+@Composable
+private fun WaitingLine(text: String) {
+    Row(Modifier.padding(top = 12.dp), verticalAlignment = Alignment.CenterVertically) {
+        Spinner(size = 18.dp)
+        Spacer(Modifier.width(10.dp))
+        Text(text, style = MaterialTheme.typography.labelMedium, color = Muted)
     }
 }
 

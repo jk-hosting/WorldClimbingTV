@@ -27,6 +27,8 @@ class WctvApp : Application() {
         // does the same as its first step). A failure here must not stop the app from opening.
         runCatching { GlobalPreferences.instance(this) }
             .onFailure { CrashLog.write(this, "Engine init failed (app kept running)", it) }
+        // Optional YouTube sign-in: loads a saved account before the first video is fetched.
+        com.jk.worldclimbingtv.playback.YouTubeSignIn.init()
         // Disk cache for thumbnails (HttpURLConnection honours it).
         runCatching { HttpResponseCache.install(File(cacheDir, "http"), 64L * 1024 * 1024) }
         calendar = CalendarRepository(this)

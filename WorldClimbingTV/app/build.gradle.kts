@@ -121,6 +121,8 @@ dependencies {
     implementation(project(":engine:exo-ui"))
     implementation(project(":engine:exo-okhttp"))
     implementation("com.squareup.okhttp3:okhttp:${rootProject.extra["okhttpVersion"]}")
+    // The engine's sign-in hands back an RxJava Observable (same version the engine pins).
+    implementation("io.reactivex.rxjava2:rxjava:${rootProject.extra["rxJavaVersion"]}")
 
     // UI: Compose for TV (tv-material, as Beam). Lists are the standard Compose 1.7 lazy layouts:
     // tv-foundation's alpha TvLazy* lists crash in D-pad focus search on Compose 1.6.

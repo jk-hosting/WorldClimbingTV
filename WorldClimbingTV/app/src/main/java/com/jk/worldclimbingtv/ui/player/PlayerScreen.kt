@@ -70,6 +70,7 @@ import com.jk.worldclimbingtv.ui.components.Spinner
 import com.jk.worldclimbingtv.ui.components.RemoteImage
 import com.jk.worldclimbingtv.data.Thumbs
 import com.jk.worldclimbingtv.playback.FailKind
+import com.jk.worldclimbingtv.playback.YouTubeSignIn
 import com.google.android.exoplayer2.text.CaptionStyleCompat
 import androidx.core.content.res.ResourcesCompat
 import com.jk.worldclimbingtv.ui.theme.Accent
@@ -496,11 +497,21 @@ fun PlayerScreen(
                     FailKind.Offline -> "No connection" to
                         "The Shield can't reach the internet. Check the network or VPN, then try again."
                     FailKind.Region -> "Not available in your region" to status.message
+                    FailKind.BotCheck -> "YouTube wants a sign-in" to (
+                        if (YouTubeSignIn.isSignedIn) {
+                            "YouTube still says this network looks like a bot, even signed in. " +
+                                "Switch to a different VPN server, then try again."
+                        } else {
+                            "YouTube won't play to this network without an account (\"${status.message}\"). " +
+                                "Sign in to YouTube on the Info screen, or switch to a different VPN server, then try again."
+                        }
+                    )
                     FailKind.Unavailable -> "Stream unavailable" to status.message
                     FailKind.Error -> "Can't play this stream" to status.message
                 }
                 // Region blocks and removed / private videos won't change with a retry.
-                val canRetry = status.kind == FailKind.Offline || status.kind == FailKind.Error
+                val canRetry = status.kind == FailKind.Offline || status.kind == FailKind.Error ||
+                    status.kind == FailKind.BotCheck
                 StatusPanel(
                     Modifier.align(Alignment.Center), heading, detail,
                     onRetry = if (canRetry) ({ controller.retry() }) else null,

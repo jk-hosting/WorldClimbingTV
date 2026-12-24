@@ -1,6 +1,8 @@
 package com.jk.worldclimbingtv.playback
 
+import android.util.Pair
 import android.view.Display
+import com.google.android.exoplayer2.RendererCapabilities
 import com.google.android.exoplayer2.source.TrackGroup
 import com.google.android.exoplayer2.source.TrackGroupArray
 import com.google.android.exoplayer2.trackselection.DefaultTrackSelector
@@ -16,6 +18,9 @@ import kotlin.math.roundToInt
  * in hardware up to 4K60 (SmartTube's default there is VP9 too). Streams without VP9, or a device
  * that can't decode it, fall back to the next group as before. Picks made in the Quality menu
  * (overrides) are untouched.
+ *
+ * Also keeps to the normal audio when YouTube offers a "voice boost" copy of it next to it: same
+ * language and bitrate, so ExoPlayer could pick either (SmartTube avoids it in its app layer).
  */
 class PreferVp9TrackSelector(factory: TrackSelection.Factory) : DefaultTrackSelector(factory) {
 
@@ -36,9 +41,39 @@ class PreferVp9TrackSelector(factory: TrackSelection.Factory) : DefaultTrackSele
         return super.selectVideoTrack(reordered, supports, mixedMimeTypeAdaptationSupports, params, enableAdaptiveTrackSelection)
     }
 
+    override fun selectAudioTrack(
+        groups: TrackGroupArray,
+        formatSupports: Array<IntArray>,
+        mixedMimeTypeAdaptationSupports: Int,
+        params: DefaultTrackSelector.Parameters,
+        enableAdaptiveTrackSelection: Boolean,
+    ): Pair<TrackSelection.Definition, AudioTrackScore>? {
+        // Voice boost copies count as unsupported here, unless the language has nothing else.
+        val normalLanguages = (0 until groups.length).flatMap { g ->
+            (0 until groups[g].length)
+                .filter { isHandled(formatSupports[g][it]) && !groups[g].getFormat(it).isVb }
+                .map { groups[g].getFormat(it).language }
+        }.toSet()
+        val supports = Array(groups.length) { g ->
+            IntArray(groups[g].length) { t ->
+                val f = groups[g].getFormat(t)
+                if (f.isVb && f.language in normalLanguages) RendererCapabilities.FORMAT_UNSUPPORTED_TYPE
+                else formatSupports[g][t]
+            }
+        }
+        return super.selectAudioTrack(groups, supports, mixedMimeTypeAdaptationSupports, params, enableAdaptiveTrackSelection)
+    }
+
+    private fun isHandled(support: Int): Boolean =
+        (support and RendererCapabilities.FORMAT_SUPPORT_MASK) == RendererCapabilities.FORMAT_HANDLED
+
     private fun isVp9(group: TrackGroup): Boolean =
         (0 until group.length).any { group.getFormat(it).sampleMimeType == MimeTypes.VIDEO_VP9 }
 }
+
+/** [tracks] of this audio group without the voice boost copies, unless there is nothing else. */
+fun TrackGroup.withoutVoiceBoost(tracks: List<Int>): List<Int> =
+    tracks.filter { !getFormat(it).isVb }.ifEmpty { tracks }
 
 /**
  * Display mode whose refresh rate fits [fps] (same resolution as now), for smooth motion: IFSC

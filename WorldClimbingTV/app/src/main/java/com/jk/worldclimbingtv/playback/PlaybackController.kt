@@ -414,7 +414,7 @@ class PlaybackController(private val context: Context, private val scope: Corout
             return byLanguage.keys.map { TrackOption(it, null, true) {} }
         }
         return byLanguage.map { (name, g) ->
-            val tracks = (0 until groups[g].length).filter { supported(r, g, it) }.toIntArray()
+            val tracks = groups[g].withoutVoiceBoost((0 until groups[g].length).filter { supported(r, g, it) }).toIntArray()
             TrackOption(name, null, g == activeGroup) {
                 wantedAudio = AudioLanguage.parse(groups[g].getFormat(tracks.first()))?.code ?: wantedAudio
                 update { setSelectionOverride(r, groups, DefaultTrackSelector.SelectionOverride(g, *tracks)) }
@@ -433,7 +433,7 @@ class PlaybackController(private val context: Context, private val scope: Corout
         audioPending = false
         val groups = info.getTrackGroups(r)
         val candidates = (0 until groups.length).mapNotNull { g ->
-            val tracks = (0 until groups[g].length).filter { supported(r, g, it) }
+            val tracks = groups[g].withoutVoiceBoost((0 until groups[g].length).filter { supported(r, g, it) })
             if (tracks.isEmpty()) null else Triple(g, tracks.toIntArray(), groups[g].getFormat(tracks.first()))
         }
         if (candidates.size <= 1) return

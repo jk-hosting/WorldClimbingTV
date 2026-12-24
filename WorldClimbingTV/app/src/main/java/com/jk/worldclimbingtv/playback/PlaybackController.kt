@@ -8,7 +8,6 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import com.google.android.exoplayer2.C
-import com.google.android.exoplayer2.DefaultRenderersFactory
 import com.google.android.exoplayer2.ExoPlaybackException
 import com.google.android.exoplayer2.ExoPlayerFactory
 import com.google.android.exoplayer2.Format
@@ -17,15 +16,17 @@ import com.google.android.exoplayer2.Player
 import com.google.android.exoplayer2.RendererCapabilities
 import com.google.android.exoplayer2.SimpleExoPlayer
 import com.google.android.exoplayer2.SeekParameters
-import com.google.android.exoplayer2.mediacodec.MediaCodecInfo
-import com.google.android.exoplayer2.mediacodec.MediaCodecSelector
+import com.google.android.exoplayer2.analytics.AnalyticsListener
+import com.google.android.exoplayer2.source.TrackGroup
 import com.google.android.exoplayer2.source.TrackGroupArray
 import com.google.android.exoplayer2.source.sabr.manifest.SabrManifest
 import com.google.android.exoplayer2.source.sabr.parser.exceptions.PoTokenError
+import com.google.android.exoplayer2.source.sabr.parser.exceptions.SabrBackoffError
 import com.google.android.exoplayer2.source.sabr.parser.exceptions.SabrReloadPlayerError
 import com.google.android.exoplayer2.trackselection.AdaptiveTrackSelection
 import com.google.android.exoplayer2.trackselection.DefaultTrackSelector
 import com.google.android.exoplayer2.upstream.DefaultBandwidthMeter
+import com.google.android.exoplayer2.trackselection.TrackSelection
 import com.google.android.exoplayer2.trackselection.TrackSelectionArray
 import com.google.android.exoplayer2.upstream.HttpDataSource
 import com.google.android.exoplayer2.util.MimeTypes
@@ -85,7 +86,7 @@ class PlaybackController(private val context: Context, private val scope: Corout
 
     // Adaptive quality: steps up after 5 s of buffer (default 10) and spends 80% of the measured
     // bandwidth (default 75%); with the larger buffer that settles on a higher quality sooner.
-    private val trackSelector = PreferVp9TrackSelector(
+    private val trackSelector = QualityTrackSelector(
         AdaptiveTrackSelection.Factory(5_000, 25_000, 25_000, 0.8f)
     ).apply {
         setParameters(
@@ -104,11 +105,32 @@ class PlaybackController(private val context: Context, private val scope: Corout
     var bufferSize by mutableStateOf(loadControl.size)
         private set
 
+    /** The AV1 setting: only there to choose without hardware for it (always on with it). */
+    val av1Choice = Av1Support.device == Av1Support.Software
+    var softwareAv1 by mutableStateOf(prefs.getBoolean(PREF_AV1, false))
+        private set
+
+    init {
+        trackSelector.av1 = wantsAv1()
+    }
+
+    private fun wantsAv1(): Boolean = when (Av1Support.device) {
+        Av1Support.Hardware -> true
+        Av1Support.Software -> softwareAv1
+        Av1Support.None -> false
+    }
+
+    /** Applies at once (the picture restarts from the same place) and is remembered. */
+    fun chooseSoftwareAv1(on: Boolean) {
+        softwareAv1 = on
+        prefs.edit().putBoolean(PREF_AV1, on).apply()
+        trackSelector.av1 = wantsAv1()
+        tracksVersion++
+    }
+
     val player: SimpleExoPlayer = ExoPlayerFactory.newSimpleInstance(
         context,
-        DefaultRenderersFactory(context)
-            .setExtensionRendererMode(DefaultRenderersFactory.EXTENSION_RENDERER_MODE_OFF)
-            .setMediaCodecSelector(NoAv1CodecSelector),
+        AppRenderersFactory(context) { trackSelector.av1 },
         trackSelector,
         loadControl,
         null,
@@ -126,8 +148,21 @@ class PlaybackController(private val context: Context, private val scope: Corout
     private var audioPending = false
     /** When the current stretch of buffering (with play requested) started; 0 when not stalled. */
     private var stallSinceMs = 0L
+    /** The source has the high-bitrate version, and the video it failed for, if any. */
+    private var highBitrateOffered = false
+    private var highBitrateFailedFor: String? = null
+    /** Name of the video decoder in use, for the stats. */
+    var videoDecoder: String? = null
+        private set
 
     init {
+        player.addAnalyticsListener(object : AnalyticsListener {
+            override fun onDecoderInitialized(
+                eventTime: AnalyticsListener.EventTime, trackType: Int, decoderName: String, initializationDurationMs: Long
+            ) {
+                if (trackType == C.TRACK_TYPE_VIDEO) videoDecoder = decoderName
+            }
+        })
         player.addVideoListener(object : com.google.android.exoplayer2.video.VideoListener {
             override fun onRenderedFirstFrame() {
                 hasFirstFrame = true
@@ -180,6 +215,10 @@ class PlaybackController(private val context: Context, private val scope: Corout
         }
         val waited = now - stallSinceMs
         val sabrError = (player.currentManifest as? SabrManifest)?.unthrownError
+        // Auto's high-bitrate pick is too much for the connection: back to the adaptive qualities.
+        if (sabrError == null && waited >= HIGH_BITRATE_STALL_MS && highBitratePlaying && trackSelector.autoHighBitrate) {
+            trackSelector.autoHighBitrate = false
+        }
         if ((sabrError != null && waited >= SABR_STALL_MS) || waited >= STALL_MS) recover(sabrError)
     }
 
@@ -208,6 +247,19 @@ class PlaybackController(private val context: Context, private val scope: Corout
             return
         }
         reloads++
+        if (error is ExoPlaybackException && error.type == ExoPlaybackException.TYPE_RENDERER &&
+            selectedVideo()?.sampleMimeType == MimeTypes.VIDEO_AV1
+        ) {
+            // The AV1 decoder gave up: the other codecs for the rest of this visit.
+            trackSelector.av1 = false
+        }
+        val sabrProblem = error.causes().any { it is PoTokenError || it is SabrReloadPlayerError || it is SabrBackoffError }
+        if (highBitrateOffered && !sabrProblem && (highBitratePlaying || player.currentTrackGroups.isEmpty)) {
+            // Its playlist or segments failed: the same stream without it.
+            highBitrateFailedFor = id
+            load(id, player.currentPosition, showLoading = false)
+            return
+        }
         val service = YouTubeServiceManager.instance()
         val reload = error.causes().filterIsInstance<SabrReloadPlayerError>().firstOrNull()
         when {
@@ -231,6 +283,7 @@ class PlaybackController(private val context: Context, private val scope: Corout
         isEnded = false
         hasFirstFrame = false
         storyboard = null
+        trackSelector.autoHighBitrate = true
         load(id, startAtMs, showLoading = true)
     }
 
@@ -254,7 +307,7 @@ class PlaybackController(private val context: Context, private val scope: Corout
         }
         loadJob = scope.launch {
             val result = try {
-                withContext(Dispatchers.IO) { StreamResolver.resolve(context, id) }
+                withContext(Dispatchers.IO) { StreamResolver.resolve(context, id, highBitrate = id != highBitrateFailedFor) }
             } catch (e: Throwable) {
                 if (videoId == id) {
                     status = Status.Failed(
@@ -270,6 +323,7 @@ class PlaybackController(private val context: Context, private val scope: Corout
                     isLive = result.live
                     sourceKind = result.kind
                     storyboard = result.storyboard
+                    highBitrateOffered = result.highBitrate
                     audioPending = true
                     // Replays seek to the nearest keyframe: playback resumes from the segment start
                     // instead of decoding up to the exact frame (quicker after a seek or resume).
@@ -343,6 +397,23 @@ class PlaybackController(private val context: Context, private val scope: Corout
         }
     }
 
+    /** Several when AV1 is decoded in software (it has its own); one plays at a time. */
+    private fun videoRenderers(): List<Int> {
+        val info = trackSelector.currentMappedTrackInfo ?: return emptyList()
+        return (0 until info.rendererCount).filter {
+            info.getRendererType(it) == C.TRACK_TYPE_VIDEO && info.getTrackGroups(it).length > 0
+        }
+    }
+
+    private fun videoSelection(): TrackSelection? =
+        videoRenderers().firstNotNullOfOrNull { player.currentTrackSelections.get(it) }
+
+    private fun selectedVideo(): Format? = videoSelection()?.selectedFormat
+
+    /** The high-bitrate 1080p is what plays. */
+    val highBitratePlaying: Boolean
+        get() = highBitrateOffered && videoSelection()?.trackGroup?.isHighBitrate == true
+
     private fun supported(r: Int, g: Int, t: Int): Boolean =
         trackSelector.currentMappedTrackInfo?.getTrackSupport(r, g, t) == RendererCapabilities.FORMAT_HANDLED
 
@@ -358,36 +429,52 @@ class PlaybackController(private val context: Context, private val scope: Corout
         tracksVersion++
     }
 
-    /** "Auto" plus one entry per resolution (the playing codec preferred). */
+    /** "Auto" plus one entry per resolution (the playing codec preferred, then AV1 if on, VP9). */
     fun videoOptions(): List<TrackOption> {
         val info = trackSelector.currentMappedTrackInfo ?: return emptyList()
-        val r = renderer(C.TRACK_TYPE_VIDEO) ?: return emptyList()
-        val groups = info.getTrackGroups(r)
-        val override = trackSelector.parameters.getSelectionOverride(r, groups)
-        val playingGroup = selectedGroup(r, groups)
-        val byLabel = LinkedHashMap<String, Pair<Int, Int>>()
-        val candidates = buildList {
-            for (g in 0 until groups.length) for (t in 0 until groups[g].length) {
-                if (supported(r, g, t)) add(Triple(g, t, groups[g].getFormat(t)))
-            }
-        }.sortedWith(compareByDescending<Triple<Int, Int, Format>> { it.third.height }
-            .thenByDescending { it.third.frameRate }
-            .thenBy { if (it.first == playingGroup) 0 else 1 })
-        for ((g, t, f) in candidates) {
-            if (f.height <= 0) continue
-            val label = resolutionLabel(f)
-            if (label !in byLabel) byLabel[label] = g to t
+        val renderers = videoRenderers()
+        if (renderers.isEmpty()) return emptyList()
+        data class Candidate(val r: Int, val g: Int, val t: Int, val group: TrackGroup) {
+            val format: Format = group.getFormat(t)
+            val high = highBitrateOffered && group.isHighBitrate
         }
-        val current = selectedFormat(r)
+        val params = trackSelector.parameters
+        val playing = videoSelection()?.trackGroup
+        val byLabel = LinkedHashMap<String, Candidate>()
+        buildList {
+            for (r in renderers) {
+                val groups = info.getTrackGroups(r)
+                for (g in 0 until groups.length) for (t in 0 until groups[g].length) {
+                    if (supported(r, g, t)) add(Candidate(r, g, t, groups[g]))
+                }
+            }
+        }.filter { it.format.height > 0 }.sortedWith(
+            compareByDescending<Candidate> { it.format.height }
+                .thenBy { if (it.high) 0 else 1 }
+                .thenByDescending { it.format.frameRate }
+                .thenBy { if (it.group == playing) 0 else 1 }
+                .thenBy {
+                    when (it.format.sampleMimeType) {
+                        MimeTypes.VIDEO_AV1 -> 0
+                        MimeTypes.VIDEO_VP9 -> 1
+                        else -> 2
+                    }
+                }
+        ).forEach { byLabel.putIfAbsent(qualityLabel(it.format, it.high), it) }
+        val overridden = renderers.firstOrNull { params.hasSelectionOverride(it, info.getTrackGroups(it)) }
         val auto = TrackOption(
             "Auto",
-            current?.let { resolutionLabel(it) },
-            override == null,
-        ) { update { clearSelectionOverrides(r) } }
-        return listOf(auto) + byLabel.map { (label, gt) ->
-            val (g, t) = gt
-            TrackOption(label, codecName(groups[g].getFormat(t)), override != null && override.groupIndex == g && override.containsTrack(t)) {
-                update { setSelectionOverride(r, groups, DefaultTrackSelector.SelectionOverride(g, t)) }
+            selectedVideo()?.let { qualityLabel(it, highBitratePlaying) },
+            overridden == null,
+        ) { update { renderers.forEach { clearSelectionOverrides(it) } } }
+        return listOf(auto) + byLabel.map { (label, c) ->
+            val groups = info.getTrackGroups(c.r)
+            val override = if (c.r == overridden) params.getSelectionOverride(c.r, groups) else null
+            TrackOption(label, codecName(c.format), override != null && override.groupIndex == c.g && override.containsTrack(c.t)) {
+                update {
+                    renderers.forEach { clearSelectionOverrides(it) }
+                    setSelectionOverride(c.r, groups, DefaultTrackSelector.SelectionOverride(c.g, c.t))
+                }
             }
         }
     }
@@ -479,8 +566,7 @@ class PlaybackController(private val context: Context, private val scope: Corout
 
     /** Highest frame rate of the video renditions being played (for refresh-rate matching). */
     fun contentFrameRate(): Float? {
-        val r = renderer(C.TRACK_TYPE_VIDEO) ?: return null
-        val group = player.currentTrackSelections.get(r)?.trackGroup ?: return null
+        val group = videoSelection()?.trackGroup ?: return null
         return (0 until group.length).map { group.getFormat(it).frameRate }.filter { it > 0f }.maxOrNull()
     }
 
@@ -507,7 +593,10 @@ class PlaybackController(private val context: Context, private val scope: Corout
         const val STALL_MS = 14_000L
         const val END_TOLERANCE_MS = 3_000L
         const val DEFAULT_AUDIO_LANGUAGE = "en"
+        /** Buffering this long on Auto's high-bitrate pick: the connection isn't up to it. */
+        const val HIGH_BITRATE_STALL_MS = 5_000L
         const val PREF_BUFFER = "buffer"
+        const val PREF_AV1 = "av1_software"
         val REGION_WORDS = listOf("country", "region", "location")
         /** YouTube's "Sign in to confirm you're not a bot": it won't serve this network anonymously. */
         val BOT_WORDS = listOf("not a bot")
@@ -538,6 +627,9 @@ fun resolutionLabel(f: Format): String {
     return "${f.height}p$fps"
 }
 
+fun qualityLabel(f: Format, highBitrate: Boolean): String =
+    resolutionLabel(f) + if (highBitrate) " High bitrate" else ""
+
 fun codecName(f: Format?): String? {
     val codecs = f?.codecs ?: return f?.sampleMimeType?.substringAfter('/')
     return when {
@@ -564,18 +656,6 @@ fun languageName(language: String?, label: String?): String? {
         return lang
     }
     return label?.takeIf { it.isNotBlank() }
-}
-
-/** The 2015 SHIELD (Tegra X1) has no AV1 hardware decoder; never let ExoPlayer pick AV1. */
-object NoAv1CodecSelector : MediaCodecSelector {
-    override fun getDecoderInfos(
-        mimeType: String, requiresSecureDecoder: Boolean, requiresTunnelingDecoder: Boolean
-    ): List<MediaCodecInfo> =
-        if (mimeType == MimeTypes.VIDEO_AV1) emptyList()
-        else MediaCodecSelector.DEFAULT.getDecoderInfos(mimeType, requiresSecureDecoder, requiresTunnelingDecoder)
-
-    override fun getPassthroughDecoderInfo(): MediaCodecInfo? =
-        MediaCodecSelector.DEFAULT.passthroughDecoderInfo
 }
 
 /**

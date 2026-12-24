@@ -77,6 +77,7 @@ private val Credits = listOf(
     Credit("Competition calendar", "sportclimbing/ifsc-calendar and sportclimbing/web, by Nico (nicoswd)", "MIT License"),
     Credit("SmartTube engine", "SmartTube, MediaServiceCore and SharedModules, by Yuriy Liskov (yuliskov)", "MIT License"),
     Credit("ExoPlayer", "Google, in SmartTube's fork of the Amazon port", "Apache License 2.0"),
+    Credit("dav1d", "AV1 decoder, by VideoLAN and the dav1d authors", "BSD 2-Clause License"),
     Credit("Android Jetpack", "AndroidX, Jetpack Compose and Compose for TV, by Google", "Apache License 2.0"),
     Credit("Kotlin", "Kotlin standard library and kotlinx.coroutines, by JetBrains", "Apache License 2.0"),
     Credit("OkHttp, Okio, Retrofit", "Square", "Apache License 2.0"),

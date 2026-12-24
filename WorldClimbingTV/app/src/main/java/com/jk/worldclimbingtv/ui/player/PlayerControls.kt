@@ -375,6 +375,12 @@ fun SettingsPanel(
                     if (captions.size > 1) onNavigate(PanelPage.Captions)
                 }
                 PanelRow("Speed", speedLabel(controller.speed)) { onNavigate(PanelPage.Speed) }
+                // Devices with hardware AV1 always use it: nothing to choose there.
+                if (controller.av1Choice) {
+                    PanelRow("AV1 (software)", if (controller.softwareAv1) "On" else "Off") {
+                        controller.chooseSoftwareAv1(!controller.softwareAv1)
+                    }
+                }
                 PanelRow("Buffer", controller.bufferSize.label) { onNavigate(PanelPage.Buffer) }
                 PanelRow("Match frame rate", if (matchFrameRate) "On" else "Off") { onMatchFrameRateChange(!matchFrameRate) }
                 PanelRow("Stats for nerds", if (statsVisible) "On" else "Off") { onStatsChange(!statsVisible) }
@@ -551,12 +557,13 @@ fun StatsOverlay(controller: PlaybackController, tick: Int, modifier: Modifier =
         val counters = p.videoDecoderCounters
         val bufferS = ((p.bufferedPosition - p.currentPosition).coerceAtLeast(0) / 1000)
         buildList {
-            add("Source:  ${controller.sourceKind ?: "—"}  ·  ${controller.videoId ?: ""}")
+            add("Source:  ${controller.sourceKind ?: "—"}${if (controller.highBitratePlaying) " + high bitrate" else ""}  ·  ${controller.videoId ?: ""}")
             if (v != null) {
                 val fps = if (v.frameRate > 0) String.format("%.0f fps", v.frameRate) else ""
                 val mbps = if (v.bitrate > 0) String.format("%.1f Mbps", v.bitrate / 1_000_000f) else ""
                 add("Video:   ${v.width}×${v.height}  ${codecName(v) ?: ""}  $fps  $mbps".trimEnd())
             }
+            controller.videoDecoder?.let { add("Decoder: $it") }
             if (a != null) {
                 val khz = if (a.sampleRate > 0) String.format("%.1f kHz", a.sampleRate / 1000f) else ""
                 val kbps = if (a.bitrate > 0) "${a.bitrate / 1000} kbps" else ""

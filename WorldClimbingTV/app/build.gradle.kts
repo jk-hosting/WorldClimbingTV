@@ -121,6 +121,8 @@ dependencies {
     implementation(project(":engine:exo-ui"))
     implementation(project(":engine:exo-okhttp"))
     implementation("com.squareup.okhttp3:okhttp:${rootProject.extra["okhttpVersion"]}")
+    // Only to compile against the engine's YouTube API calls (HighBitrateLookup); it ships with it.
+    compileOnly("com.squareup.retrofit2:retrofit:2.5.0")
     // The engine's sign-in hands back an RxJava Observable (same version the engine pins).
     implementation("io.reactivex.rxjava2:rxjava:${rootProject.extra["rxJavaVersion"]}")
 

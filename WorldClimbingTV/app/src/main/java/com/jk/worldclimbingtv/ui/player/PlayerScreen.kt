@@ -62,7 +62,7 @@ import com.jk.worldclimbingtv.data.Event
 import com.jk.worldclimbingtv.data.Format
 import com.jk.worldclimbingtv.playback.PlaybackController
 import com.jk.worldclimbingtv.playback.codecName
-import com.jk.worldclimbingtv.playback.resolutionLabel
+import com.jk.worldclimbingtv.playback.qualityLabel
 import com.jk.worldclimbingtv.playback.speedLabel
 import com.jk.worldclimbingtv.ui.components.Badge
 import com.jk.worldclimbingtv.ui.components.HeroButton
@@ -570,7 +570,7 @@ fun PlayerScreen(
                     Row(Modifier.padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                         if (controller.isLive) Badge("LIVE", LiveRed, filled = true)
                         controller.player.videoFormat?.let { f ->
-                            if (f.height > 0) Badge(resolutionLabel(f), Accent)
+                            if (f.height > 0) Badge(qualityLabel(f, controller.highBitratePlaying), Accent)
                             codecName(f)?.let { Badge(it) }
                         }
                         if (controller.captionsOn) Badge("CC")

@@ -15,6 +15,9 @@
 -keep class com.eclipsesource.** { *; }
 -keep class android.support.** { *; }
 
+# dav1d decoder: libdav1dJNI.so binds to these names.
+-keep class com.example.beam.dav1d.** { *; }
+
 # Engine libraries.
 -keep class com.fasterxml.** { *; }
 -keep class com.florianingerl.** { *; }

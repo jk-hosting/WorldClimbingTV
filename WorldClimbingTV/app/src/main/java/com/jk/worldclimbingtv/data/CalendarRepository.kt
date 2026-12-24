@@ -28,7 +28,7 @@ data class CalendarState(
  * Calendar data, all published by sportclimbing (nothing to run or pay for):
  *  - current season: the latest ifsc-calendar release (rebuilt upstream once a day);
  *  - finished seasons: sportclimbing/web's events_YYYY.json files;
- *  - 2020–2025 ship inside the APK, so they load instantly and survive upstream going away.
+ *  - 2020–2026 ship inside the APK, so they load instantly and survive upstream going away.
  * Every download is cached on disk; a failed refresh keeps showing the last good copy.
  */
 class CalendarRepository(private val context: Context) {
@@ -113,7 +113,7 @@ class CalendarRepository(private val context: Context) {
         const val WEB_BASE = "https://raw.githubusercontent.com/sportclimbing/web/main/events/"
         private const val CURRENT_FILE = "current.json"
         private const val DAY_MS = 24L * 60 * 60 * 1000
-        val BUNDLED = 2020..2025
+        val BUNDLED = 2020..2026
 
         fun httpGet(url: String): String {
             val conn = URL(url).openConnection() as HttpURLConnection

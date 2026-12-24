@@ -1,0 +1,5365 @@
+{
+  "events": [
+    {
+      "id": 1520,
+      "league_name": "Games",
+      "season": 2026,
+      "name": "Asian Beach Games Sanya 2026",
+      "slug": "asian-beach-games-sanya-2026",
+      "country": "CHN",
+      "country_name": "China",
+      "location": "Sanya",
+      "site_url": "https://ifsc.stream/season/2026/event/asian-beach-games-sanya-2026-1520/",
+      "infosheet_url": null,
+      "event_url": "https://www.worldclimbing.com/events/asian-beach-games-sanya-2026",
+      "tickets": {
+        "summary": "",
+        "purchase_url": ""
+      },
+      "disciplines": [
+        "speed"
+      ],
+      "starts_at": "2026-04-22T08:00:00+08:00",
+      "ends_at": "2026-04-30T16:00:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "rounds": [
+        {
+          "name": "Men's Speed Qualification",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-04-22T08:00:00+08:00",
+          "ends_at": "2026-04-22T09:30:00+08:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Speed Semi-final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-04-22T08:00:00+08:00",
+          "ends_at": "2026-04-22T09:30:00+08:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Speed Final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "final",
+          "starts_at": "2026-04-22T08:00:00+08:00",
+          "ends_at": "2026-04-22T09:30:00+08:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Speed Relay Qualification",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-04-22T08:00:00+08:00",
+          "ends_at": "2026-04-22T09:30:00+08:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Speed Relay Semi-final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-04-22T08:00:00+08:00",
+          "ends_at": "2026-04-22T09:30:00+08:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Speed Relay Final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "final",
+          "starts_at": "2026-04-22T08:00:00+08:00",
+          "ends_at": "2026-04-22T09:30:00+08:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Speed Qualification",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-04-22T08:00:00+08:00",
+          "ends_at": "2026-04-22T09:30:00+08:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Speed Semi-final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-04-22T08:00:00+08:00",
+          "ends_at": "2026-04-22T09:30:00+08:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Speed Final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "final",
+          "starts_at": "2026-04-22T08:00:00+08:00",
+          "ends_at": "2026-04-22T09:30:00+08:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Speed Relay Qualification",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-04-22T08:00:00+08:00",
+          "ends_at": "2026-04-22T09:30:00+08:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Speed Relay Semi-final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-04-22T08:00:00+08:00",
+          "ends_at": "2026-04-22T09:30:00+08:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Speed Relay Final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "final",
+          "starts_at": "2026-04-22T08:00:00+08:00",
+          "ends_at": "2026-04-22T09:30:00+08:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        }
+      ]
+    },
+    {
+      "id": 1524,
+      "league_name": "World Cups and World Championships",
+      "season": 2026,
+      "name": "World Climbing Series Keqiao 2026",
+      "slug": "world-climbing-series-keqiao-2026",
+      "country": "CHN",
+      "country_name": "China",
+      "location": "Keqiao",
+      "site_url": "https://ifsc.stream/season/2026/event/world-climbing-series-keqiao-2026-1524/",
+      "infosheet_url": "https://ifsc.results.info/events/1524/infosheet",
+      "event_url": "https://www.worldclimbing.com/events/world-climbing-series-keqiao-2026",
+      "tickets": {
+        "summary": "Tickets are required for all competition rounds including Qualification Semi-Final and Final. International ticket sales open 25 April at 12:00. Registered World Climbing athletes and team officials do not need to purchase tickets but accreditation is required to access the event.",
+        "purchase_url": "https://wag.top/"
+      },
+      "disciplines": [
+        "boulder"
+      ],
+      "starts_at": "2026-05-01T09:00:00+08:00",
+      "ends_at": "2026-05-03T19:00:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "rounds": [
+        {
+          "name": "Women's Boulder Qualification",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-05-01T09:00:00+08:00",
+          "ends_at": "2026-05-01T14:00:00+08:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Boulder Qualification",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-05-01T16:00:00+08:00",
+          "ends_at": "2026-05-01T21:00:00+08:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Boulder Semi-Final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-05-02T10:30:00+08:00",
+          "ends_at": "2026-05-02T13:17:00+08:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/7YH8fBzNSsw",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Women's Boulder Final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "final",
+          "starts_at": "2026-05-02T19:00:00+08:00",
+          "ends_at": "2026-05-02T21:12:00+08:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/T0pMaC8-6Qw",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Men's Boulder Semi-Final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-05-03T10:30:00+08:00",
+          "ends_at": "2026-05-03T13:16:00+08:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/rlFa7Vbms2g",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Men's Boulder Final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "final",
+          "starts_at": "2026-05-03T19:00:00+08:00",
+          "ends_at": "2026-05-03T21:20:00+08:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/cpsBa_t-jew",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1525,
+      "league_name": "World Cups and World Championships",
+      "season": 2026,
+      "name": "World Climbing Series Wujiang 2026",
+      "slug": "world-climbing-series-wujiang-2026",
+      "country": "CHN",
+      "country_name": "China",
+      "location": "Wujiang",
+      "site_url": "https://ifsc.stream/season/2026/event/world-climbing-series-wujiang-2026-1525/",
+      "infosheet_url": "https://ifsc.results.info/events/1525/infosheet",
+      "event_url": "https://www.worldclimbing.com/events/world-climbing-series-wujiang-2026",
+      "tickets": {
+        "summary": "Tickets start selling from 10:00 on 1 May (Beijing time). For international buyers who cannot purchase on the official platform contact Miss Lorraine Feng Jiahui at ffengjh@outlook.com or +86 13974868120. Special ticket service is available for athletes family members only. If you cannot buy tickets online fill the form and email the contact. Ticket price is the same as on the official platform. Tickets are personal and non transfer able, one ticket per person, seats are randomly assigned. Deadline to request tickets is two days before the competition. Tickets will be issued via on site pick up or QR code.",
+        "purchase_url": ""
+      },
+      "disciplines": [
+        "lead",
+        "speed"
+      ],
+      "starts_at": "2026-05-08T09:00:00+08:00",
+      "ends_at": "2026-05-10T20:00:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "rounds": [
+        {
+          "name": "Men's & Women's Lead Qualification",
+          "categories": [
+            "women",
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-05-08T09:00:00+08:00",
+          "ends_at": "2026-05-08T16:00:00+08:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's & Women's Lead Semi-Final",
+          "categories": [
+            "men",
+            "women"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-05-09T10:30:00+08:00",
+          "ends_at": "2026-05-09T13:16:00+08:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/wFNyaNABVs4",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Men's & Women's Lead Final",
+          "categories": [
+            "men",
+            "women"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "final",
+          "starts_at": "2026-05-09T19:00:00+08:00",
+          "ends_at": "2026-05-09T21:40:00+08:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/g8pk_iHtRiM",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Men's & Women's Speed Qualification",
+          "categories": [
+            "men",
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-05-10T13:00:00+08:00",
+          "ends_at": "2026-05-10T14:57:00+08:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/cgUMxCnZ-6I",
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's & Women's Speed Final",
+          "categories": [
+            "men",
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "final",
+          "starts_at": "2026-05-10T20:00:00+08:00",
+          "ends_at": "2026-05-10T21:46:00+08:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/Qxt9TkYSVfY",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1477,
+      "league_name": "IFSC Paraclimbing",
+      "season": 2026,
+      "name": "World Climbing Para Series Salt Lake City 2026",
+      "slug": "world-climbing-para-series-salt-lake-city-2026",
+      "country": "USA",
+      "country_name": "United States",
+      "location": "Salt Lake City",
+      "site_url": "https://ifsc.stream/season/2026/event/world-climbing-para-series-salt-lake-city-2026-1477/",
+      "infosheet_url": "https://ifsc.results.info/events/1477/infosheet",
+      "event_url": "https://www.worldclimbing.com/events/world-climbing-para-series-salt-lake-city-2026",
+      "tickets": {
+        "summary": "Tickets are required for Lead Qualification and Lead Final and are available via USA Climbing Eventbrite. Registered World Climbing athletes and team officials do not need to purchase tickets but accreditation is required for all rounds.",
+        "purchase_url": ""
+      },
+      "disciplines": [
+        "lead"
+      ],
+      "starts_at": "2026-05-15T09:00:00-06:00",
+      "ends_at": "2026-05-16T12:00:00-06:00",
+      "timezone": "America/Denver",
+      "rounds": [
+        {
+          "name": "Men's & Women's Lead Qualification",
+          "categories": [
+            "women",
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-05-15T09:00:00-06:00",
+          "ends_at": "2026-05-15T10:30:00-06:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's & Women's Lead Final",
+          "categories": [
+            "women",
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "final",
+          "starts_at": "2026-05-16T12:00:00-06:00",
+          "ends_at": "2026-05-16T17:18:00-06:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/XcfIOm4i_GE",
+          "stream_blocked_regions": []
+        }
+      ]
+    },
+    {
+      "id": 1478,
+      "league_name": "World Cups and World Championships",
+      "season": 2026,
+      "name": "World Climbing Series Bern 2026",
+      "slug": "world-climbing-series-bern-2026",
+      "country": "SUI",
+      "country_name": "Switzerland",
+      "location": "Bern",
+      "site_url": "https://ifsc.stream/season/2026/event/world-climbing-series-bern-2026-1478/",
+      "infosheet_url": "https://ifsc.results.info/events/1478/infosheet",
+      "event_url": "https://www.worldclimbing.com/events/world-climbing-series-bern-2026",
+      "tickets": {
+        "summary": "Tickets are required for all days of competition and can be purchased online. Registered World Climbing athletes and team officials do not need to purchase tickets. Accreditation is required for all indoor rounds.",
+        "purchase_url": "https://shop.bernexpo.ch/section/world-climbing-series-bern-muv-festival-mdam"
+      },
+      "disciplines": [
+        "boulder"
+      ],
+      "starts_at": "2026-05-22T09:00:00+02:00",
+      "ends_at": "2026-05-24T18:00:00+02:00",
+      "timezone": "Europe/Zurich",
+      "rounds": [
+        {
+          "name": "Women's Boulder Qualification",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-05-22T09:00:00+02:00",
+          "ends_at": "2026-05-22T13:10:00+02:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Boulder Qualification",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-05-22T15:30:00+02:00",
+          "ends_at": "2026-05-22T20:05:00+02:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Boulder Semi-Final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-05-23T10:00:00+02:00",
+          "ends_at": "2026-05-23T12:49:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/tfOh2knba6c",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Women's Boulder Final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "final",
+          "starts_at": "2026-05-23T18:00:00+02:00",
+          "ends_at": "2026-05-23T20:08:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/Z2R7bspWSPo",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Men's Boulder Semi-Final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-05-24T10:00:00+02:00",
+          "ends_at": "2026-05-24T12:45:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/s0sp2fjWuzU",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Men's Boulder Final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "final",
+          "starts_at": "2026-05-24T18:00:00+02:00",
+          "ends_at": "2026-05-24T20:04:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/QVkppNWQFEU",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1479,
+      "league_name": "World Cups and World Championships",
+      "season": 2026,
+      "name": "World Climbing Series Comunidad de Madrid 2026",
+      "slug": "world-climbing-series-comunidad-de-madrid-2026",
+      "country": "ESP",
+      "country_name": "Spain",
+      "location": "Alcobendas",
+      "site_url": "https://ifsc.stream/season/2026/event/world-climbing-series-comunidad-de-madrid-2026-1479/",
+      "infosheet_url": "https://ifsc.results.info/events/1479/infosheet",
+      "event_url": "https://www.worldclimbing.com/events/world-climbing-series-comunidad-de-madrid-2026",
+      "tickets": {
+        "summary": "Free entry for the public, accreditation required to access the event, registered World Climbing athletes and team officials do not need to purchase tickets.",
+        "purchase_url": ""
+      },
+      "disciplines": [
+        "boulder",
+        "speed"
+      ],
+      "starts_at": "2026-05-28T10:00:00+02:00",
+      "ends_at": "2026-05-31T18:00:00+02:00",
+      "timezone": "Europe/Madrid",
+      "rounds": [
+        {
+          "name": "Women's Boulder Qualification",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-05-28T10:00:00+02:00",
+          "ends_at": "2026-05-28T14:05:00+02:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Boulder Qualification",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-05-28T16:30:00+02:00",
+          "ends_at": "2026-05-28T21:10:00+02:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Boulder Semi-Final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-05-29T10:30:00+02:00",
+          "ends_at": "2026-05-29T13:09:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/cN3uYjZfkr4",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Women's Boulder Final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "final",
+          "starts_at": "2026-05-29T19:00:00+02:00",
+          "ends_at": "2026-05-29T21:03:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/oaOE27vV9tU",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Men's Boulder Semi-Final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-05-30T10:30:00+02:00",
+          "ends_at": "2026-05-30T13:19:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/sfA6nto-LFw",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Men's Boulder Final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "final",
+          "starts_at": "2026-05-30T19:00:00+02:00",
+          "ends_at": "2026-05-30T21:09:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/vrjF_eFE09k",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Women's Speed Qualification",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-05-31T11:15:00+02:00",
+          "ends_at": "2026-05-31T12:15:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/-pE_ardm7xQ",
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Speed Qualification",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-05-31T14:30:00+02:00",
+          "ends_at": "2026-05-31T15:48:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/KHKXie6mH98",
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's & Women's Speed Final",
+          "categories": [
+            "men",
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "final",
+          "starts_at": "2026-05-31T18:00:00+02:00",
+          "ends_at": "2026-05-31T19:55:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/e0ydc54NRtI",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1480,
+      "league_name": "World Cups and World Championships",
+      "season": 2026,
+      "name": "World Climbing Series Prague 2026",
+      "slug": "world-climbing-series-prague-2026",
+      "country": "CZE",
+      "country_name": "Czechia",
+      "location": "Prague",
+      "site_url": "https://ifsc.stream/season/2026/event/world-climbing-series-prague-2026-1480/",
+      "infosheet_url": "https://ifsc.results.info/events/1480/infosheet",
+      "event_url": "https://www.worldclimbing.com/events/world-climbing-series-prague-2026",
+      "tickets": {
+        "summary": "Tickets are required for Boulder Semi-Final and Final and for Lead Qualification Semi-Final and Final. Registered World Climbing athletes and team officials do not need to purchase tickets but accreditation is required for all rounds. Boulder qualification is outdoors and does not require event accreditation. Venue access is limited and will be managed on a first come first served basis.",
+        "purchase_url": "https://climbingworldcup.enigoo.cz/app/tickets"
+      },
+      "disciplines": [
+        "boulder",
+        "lead"
+      ],
+      "starts_at": "2026-06-03T09:00:00+02:00",
+      "ends_at": "2026-06-07T18:00:00+02:00",
+      "timezone": "Europe/Prague",
+      "rounds": [
+        {
+          "name": "Men's Boulder Qualification",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-06-03T09:00:00+02:00",
+          "ends_at": "2026-06-03T14:00:00+02:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Boulder Qualification",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-06-03T16:30:00+02:00",
+          "ends_at": "2026-06-03T21:00:00+02:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's & Women's Lead Qualification",
+          "categories": [
+            "women",
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-06-04T10:00:00+02:00",
+          "ends_at": "2026-06-04T18:00:00+02:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Boulder Semi-Final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-06-05T12:00:00+02:00",
+          "ends_at": "2026-06-05T14:49:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/SjgO1faEass",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Men's Boulder Final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "final",
+          "starts_at": "2026-06-05T19:30:00+02:00",
+          "ends_at": "2026-06-05T21:54:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/kM4hS0yeqqI",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Women's Boulder Semi-Final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-06-06T12:00:00+02:00",
+          "ends_at": "2026-06-06T14:47:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/zidC-G0uC8E",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Women's Boulder Final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "final",
+          "starts_at": "2026-06-06T19:30:00+02:00",
+          "ends_at": "2026-06-06T21:58:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/KguHXsPh6q0",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Men's & Women's Lead Semi-Final",
+          "categories": [
+            "women",
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-06-07T10:30:00+02:00",
+          "ends_at": "2026-06-07T13:20:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/Z-cid_ptp4c",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Men's & Women's Lead Final",
+          "categories": [
+            "men",
+            "women"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "final",
+          "starts_at": "2026-06-07T18:00:00+02:00",
+          "ends_at": "2026-06-07T20:30:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/RH5C635vDao",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1481,
+      "league_name": "IFSC Paraclimbing",
+      "season": 2026,
+      "name": "World Climbing Para Series Innsbruck 2026",
+      "slug": "world-climbing-para-series-innsbruck-2026",
+      "country": "AUT",
+      "country_name": "Austria",
+      "location": "Innsbruck",
+      "site_url": "https://ifsc.stream/season/2026/event/world-climbing-para-series-innsbruck-2026-1481/",
+      "infosheet_url": "https://ifsc.results.info/events/1481/infosheet",
+      "event_url": "https://www.worldclimbing.com/events/world-climbing-para-series-innsbruck-2026",
+      "tickets": {
+        "summary": "Para Climbing qualification and final sessions are free to enter. No tickets are required for Para Climbing however venue access is limited for non accredited attendees on a first come first serve basis. Single day tickets for other World Climbing Series events go on sale 20 April. Accreditation grants access to all competitions across disciplines.",
+        "purchase_url": "https://www.worldclimbingseries.com/tickets/"
+      },
+      "disciplines": [
+        "lead"
+      ],
+      "starts_at": "2026-06-15T09:00:00+02:00",
+      "ends_at": "2026-06-16T16:00:00+02:00",
+      "timezone": "Europe/Vienna",
+      "rounds": [
+        {
+          "name": "Men's & Women's Lead Qualification",
+          "categories": [
+            "women",
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-06-15T09:00:00+02:00",
+          "ends_at": "2026-06-15T15:30:00+02:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's & Women's Lead Final",
+          "categories": [
+            "women",
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "final",
+          "starts_at": "2026-06-16T16:00:00+02:00",
+          "ends_at": "2026-06-16T22:18:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/g5dYOqcJAxI",
+          "stream_blocked_regions": []
+        }
+      ]
+    },
+    {
+      "id": 1482,
+      "league_name": "World Cups and World Championships",
+      "season": 2026,
+      "name": "World Climbing Series Innsbruck 2026",
+      "slug": "world-climbing-series-innsbruck-2026",
+      "country": "AUT",
+      "country_name": "Austria",
+      "location": "Innsbruck",
+      "site_url": "https://ifsc.stream/season/2026/event/world-climbing-series-innsbruck-2026-1482/",
+      "infosheet_url": "https://ifsc.results.info/events/1482/infosheet",
+      "event_url": "https://www.worldclimbing.com/events/world-climbing-series-innsbruck-2026",
+      "tickets": {
+        "summary": "Tickets are required for Boulder Finals Women, Boulder Finals Men, Lead Semifinals Women and Men, and Lead Finals Women and Men. All other events are free of charge but access is limited for people without a World Climbing Series Innsbruck accreditation and is on a first come first serve basis. Single day ticket sales start on 20 April.",
+        "purchase_url": "https://www.worldclimbingseries.com/tickets/"
+      },
+      "disciplines": [
+        "lead",
+        "boulder"
+      ],
+      "starts_at": "2026-06-17T09:00:00+02:00",
+      "ends_at": "2026-06-21T19:35:00+02:00",
+      "timezone": "Europe/Vienna",
+      "rounds": [
+        {
+          "name": "Women's Boulder Qualification",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-06-17T09:00:00+02:00",
+          "ends_at": "2026-06-17T13:30:00+02:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Boulder Qualification",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-06-17T15:30:00+02:00",
+          "ends_at": "2026-06-17T21:00:00+02:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Boulder Semi-Final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-06-18T13:00:00+02:00",
+          "ends_at": "2026-06-18T15:47:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/N17gY0_LeoE",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Women's Boulder Final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "final",
+          "starts_at": "2026-06-18T19:30:00+02:00",
+          "ends_at": "2026-06-18T21:49:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/l5iURs-VBwM",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Men's Boulder Semi-Final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-06-19T13:00:00+02:00",
+          "ends_at": "2026-06-19T15:48:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/yo8gSEI_iTM",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Men's Boulder Final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "final",
+          "starts_at": "2026-06-19T19:30:00+02:00",
+          "ends_at": "2026-06-19T21:48:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/LJFxLkPn_Vc",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Men's & Women's Lead Qualification",
+          "categories": [
+            "women",
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-06-20T08:00:00+02:00",
+          "ends_at": "2026-06-20T15:00:00+02:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's & Women's Lead Semi-Final",
+          "categories": [
+            "women",
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-06-20T19:35:00+02:00",
+          "ends_at": "2026-06-20T22:38:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/xXbaqqYi-V0",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Men's & Women's Lead Final",
+          "categories": [
+            "men",
+            "women"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "final",
+          "starts_at": "2026-06-21T19:35:00+02:00",
+          "ends_at": "2026-06-21T22:19:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/axEfNSG14Ko",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1483,
+      "league_name": "World Cups and World Championships",
+      "season": 2026,
+      "name": "World Climbing Series Krakow 2026",
+      "slug": "world-climbing-series-krakow-2026",
+      "country": "POL",
+      "country_name": "Poland",
+      "location": "Krakow",
+      "site_url": "https://ifsc.stream/season/2026/event/world-climbing-series-krakow-2026-1483/",
+      "infosheet_url": "https://ifsc.results.info/events/1483/infosheet",
+      "event_url": "https://www.worldclimbing.com/events/world-climbing-series-krakow-2026",
+      "tickets": {
+        "summary": "Free entry open to the public on Krakow Market Square. No tickets required.",
+        "purchase_url": ""
+      },
+      "disciplines": [
+        "speed"
+      ],
+      "starts_at": "2026-07-03T18:00:00+02:00",
+      "ends_at": "2026-07-05T12:00:00+02:00",
+      "timezone": "Europe/Warsaw",
+      "rounds": [
+        {
+          "name": "Men's & Women's Speed Qualification",
+          "categories": [
+            "men",
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-07-03T18:00:00+02:00",
+          "ends_at": "2026-07-03T18:52:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/oU3vCBggIYo",
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's & Women's Speed Final",
+          "categories": [
+            "men",
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "final",
+          "starts_at": "2026-07-04T16:00:00+02:00",
+          "ends_at": "2026-07-04T17:16:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/B942M5jFfd8",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Men's & Women's Speed Relay Qualification",
+          "categories": [
+            "men",
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-07-05T10:30:00+02:00",
+          "ends_at": "2026-07-05T11:48:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/cknjBBAZgJQ",
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's & Women's Speed Relay Final",
+          "categories": [
+            "men",
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "final",
+          "starts_at": "2026-07-05T12:00:00+02:00",
+          "ends_at": "2026-07-05T13:58:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/Szjb_K-aaf4",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1484,
+      "league_name": "World Cups and World Championships",
+      "season": 2026,
+      "name": "World Climbing Series Chamonix 2026",
+      "slug": "world-climbing-series-chamonix-2026",
+      "country": "FRA",
+      "country_name": "France",
+      "location": "Chamonix",
+      "site_url": "https://ifsc.stream/season/2026/event/world-climbing-series-chamonix-2026-1484/",
+      "infosheet_url": "https://ifsc.results.info/events/1484/infosheet",
+      "event_url": "https://www.worldclimbing.com/events/world-climbing-series-chamonix-2026",
+      "tickets": {
+        "summary": "Free entrance No tickets required",
+        "purchase_url": ""
+      },
+      "disciplines": [
+        "speed",
+        "lead"
+      ],
+      "starts_at": "2026-07-10T17:10:00+02:00",
+      "ends_at": "2026-07-12T20:30:00+02:00",
+      "timezone": "Europe/Paris",
+      "rounds": [
+        {
+          "name": "Women's Speed Qualification",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-07-10T17:10:00+02:00",
+          "ends_at": "2026-07-10T18:12:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/2e0fr3uiDJU",
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Speed Qualification",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-07-10T19:40:00+02:00",
+          "ends_at": "2026-07-10T21:05:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/bpwRn00a-4Y",
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's & Women's Lead Qualification",
+          "categories": [
+            "women",
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-07-11T08:00:00+02:00",
+          "ends_at": "2026-07-11T14:30:00+02:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's & Women's Speed Final",
+          "categories": [
+            "women",
+            "men"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "final",
+          "starts_at": "2026-07-11T21:00:00+02:00",
+          "ends_at": "2026-07-11T22:38:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/RvZXoTVxGBs",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Men's & Women's Lead Semi-Final",
+          "categories": [
+            "women",
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-07-12T10:00:00+02:00",
+          "ends_at": "2026-07-12T13:02:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/u5-efO9A-Q8",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Men's & Women's Lead Final",
+          "categories": [
+            "men",
+            "women"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "final",
+          "starts_at": "2026-07-12T20:30:00+02:00",
+          "ends_at": "2026-07-12T23:08:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/ksX7UnZobnk",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1486,
+      "league_name": "IFSC Paraclimbing",
+      "season": 2026,
+      "name": "World Climbing Para Series Laval 2026",
+      "slug": "world-climbing-para-series-laval-2026",
+      "country": "FRA",
+      "country_name": "France",
+      "location": "Laval",
+      "site_url": "https://ifsc.stream/season/2026/event/world-climbing-para-series-laval-2026-1486/",
+      "infosheet_url": "https://ifsc.results.info/events/1486/infosheet",
+      "event_url": "https://www.worldclimbing.com/events/world-climbing-para-series-laval-2026",
+      "tickets": {
+        "summary": "Tickets are required for the events. Registered World Climbing athletes and team officials do not need to purchase tickets. Accreditation is required for all indoor rounds; qualification rounds held outdoors do not require accreditation. Venue capacity is limited and access will be managed on a first-come, first-served basis.",
+        "purchase_url": ""
+      },
+      "disciplines": [
+        "lead"
+      ],
+      "starts_at": "2026-08-28T08:00:00+02:00",
+      "ends_at": "2026-08-29T20:30:00+02:00",
+      "timezone": "Europe/Paris",
+      "rounds": [
+        {
+          "name": "Men's & Women's Lead Qualification",
+          "categories": [
+            "women",
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-08-28T08:00:00+02:00",
+          "ends_at": "2026-08-28T15:30:00+02:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's & Women's Lead Final",
+          "categories": [
+            "men",
+            "women"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "final",
+          "starts_at": "2026-08-29T20:30:00+02:00",
+          "ends_at": "2026-08-30T00:28:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/BdKt38a6H8c",
+          "stream_blocked_regions": []
+        }
+      ]
+    },
+    {
+      "id": 1487,
+      "league_name": "World Cups and World Championships",
+      "season": 2026,
+      "name": "World Climbing Series Koper 2026",
+      "slug": "world-climbing-series-koper-2026",
+      "country": "SLO",
+      "country_name": "Slovenia",
+      "location": "Koper",
+      "site_url": "https://ifsc.stream/season/2026/event/world-climbing-series-koper-2026-1487/",
+      "infosheet_url": "https://ifsc.results.info/events/1487/infosheet",
+      "event_url": "https://www.worldclimbing.com/events/world-climbing-series-koper-2026",
+      "tickets": {
+        "summary": "Tickets are available from the event organizer. Registered World Climbing athletes and team officials do not need to purchase tickets. Accreditation is required for all indoor rounds.",
+        "purchase_url": "https://worldcupslo.com/tickets.php"
+      },
+      "disciplines": [
+        "lead"
+      ],
+      "starts_at": "2026-09-04T09:00:00+02:00",
+      "ends_at": "2026-09-05T20:00:00+02:00",
+      "timezone": "Europe/Ljubljana",
+      "rounds": [
+        {
+          "name": "Men's & Women's Lead Qualification",
+          "categories": [
+            "women",
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-09-04T09:00:00+02:00",
+          "ends_at": "2026-09-04T13:45:00+02:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's & Women's Lead Semi-Final",
+          "categories": [
+            "women",
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-09-04T20:00:00+02:00",
+          "ends_at": "2026-09-04T22:51:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/odEZAUSxM30",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Men's & Women's Lead Final",
+          "categories": [
+            "men",
+            "women"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "final",
+          "starts_at": "2026-09-05T20:00:00+02:00",
+          "ends_at": "2026-09-05T22:42:00+02:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/ZvdCCugSDkg",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1526,
+      "league_name": "World Cups and World Championships",
+      "season": 2026,
+      "name": "World Climbing Series Guiyang 2026",
+      "slug": "world-climbing-series-guiyang-2026",
+      "country": "CHN",
+      "country_name": "China",
+      "location": "Guiyang",
+      "site_url": "https://ifsc.stream/season/2026/event/world-climbing-series-guiyang-2026-1526/",
+      "infosheet_url": "https://ifsc.results.info/events/1526/infosheet",
+      "event_url": "https://www.worldclimbing.com/events/world-climbing-series-guiyang-2026",
+      "tickets": {
+        "summary": "Tickets are required for all competition rounds. The purchasing website will be published later. Registered World Climbing athletes and team officials do not need to purchase tickets. Accreditation is required for access.",
+        "purchase_url": ""
+      },
+      "disciplines": [
+        "speed"
+      ],
+      "starts_at": "2026-09-12T11:20:00+08:00",
+      "ends_at": "2026-09-13T20:00:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "rounds": [
+        {
+          "name": "Men's & Women's Speed Qualification",
+          "categories": [
+            "men",
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-09-12T11:20:00+08:00",
+          "ends_at": "2026-09-12T12:00:00+08:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/MPlXCJFXh2w",
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's & Women's Speed Final",
+          "categories": [
+            "women",
+            "men"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "final",
+          "starts_at": "2026-09-12T19:30:00+08:00",
+          "ends_at": "2026-09-12T20:45:00+08:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/fLO7C1FiKag",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Men's Speed Relay Qualification",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-09-13T11:00:00+08:00",
+          "ends_at": "2026-09-13T12:00:00+08:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/NodZ4CS8v3E",
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's & Women's Speed Relay Qualification",
+          "categories": [
+            "men",
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-09-13T13:00:00+08:00",
+          "ends_at": "2026-09-13T13:33:00+08:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/iXVp5Od4Prw",
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's & Women's Speed Relay Final",
+          "categories": [
+            "men",
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "final",
+          "starts_at": "2026-09-13T20:00:00+08:00",
+          "ends_at": "2026-09-13T21:38:00+08:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/zVrfjJJ40ZQ",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1539,
+      "league_name": "Games",
+      "season": 2026,
+      "name": "South American Games Santa Fe 2026",
+      "slug": "south-american-games-santa-fe-2026",
+      "country": "ARG",
+      "country_name": "Argentina",
+      "location": "Santa Fe",
+      "site_url": "https://ifsc.stream/season/2026/event/south-american-games-santa-fe-2026-1539/",
+      "infosheet_url": null,
+      "event_url": "https://www.worldclimbing.com/events/south-american-games-santa-fe-2026",
+      "tickets": {
+        "summary": "",
+        "purchase_url": ""
+      },
+      "disciplines": [
+        "lead",
+        "speed",
+        "boulder"
+      ],
+      "starts_at": "2026-09-12T08:00:00-03:00",
+      "ends_at": "2026-09-26T16:00:00-03:00",
+      "timezone": "America/Argentina/Buenos_Aires",
+      "rounds": [
+        {
+          "name": "Men's Lead Qualification",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-09-12T08:00:00-03:00",
+          "ends_at": "2026-09-12T09:30:00-03:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Lead Semi-final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-09-12T08:00:00-03:00",
+          "ends_at": "2026-09-12T09:30:00-03:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Lead Final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "final",
+          "starts_at": "2026-09-12T08:00:00-03:00",
+          "ends_at": "2026-09-12T09:30:00-03:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Speed Qualification",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-09-12T08:00:00-03:00",
+          "ends_at": "2026-09-12T09:30:00-03:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Speed Semi-final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-09-12T08:00:00-03:00",
+          "ends_at": "2026-09-12T09:30:00-03:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Speed Final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "final",
+          "starts_at": "2026-09-12T08:00:00-03:00",
+          "ends_at": "2026-09-12T09:30:00-03:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Boulder Qualification",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-09-12T08:00:00-03:00",
+          "ends_at": "2026-09-12T09:30:00-03:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Boulder Semi-final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-09-12T08:00:00-03:00",
+          "ends_at": "2026-09-12T09:30:00-03:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Boulder Final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "final",
+          "starts_at": "2026-09-12T08:00:00-03:00",
+          "ends_at": "2026-09-12T09:30:00-03:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Lead Qualification",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-09-12T08:00:00-03:00",
+          "ends_at": "2026-09-12T09:30:00-03:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Lead Semi-final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-09-12T08:00:00-03:00",
+          "ends_at": "2026-09-12T09:30:00-03:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Lead Final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "final",
+          "starts_at": "2026-09-12T08:00:00-03:00",
+          "ends_at": "2026-09-12T09:30:00-03:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Speed Qualification",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-09-12T08:00:00-03:00",
+          "ends_at": "2026-09-12T09:30:00-03:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Speed Semi-final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-09-12T08:00:00-03:00",
+          "ends_at": "2026-09-12T09:30:00-03:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Speed Final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "final",
+          "starts_at": "2026-09-12T08:00:00-03:00",
+          "ends_at": "2026-09-12T09:30:00-03:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Boulder Qualification",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-09-12T08:00:00-03:00",
+          "ends_at": "2026-09-12T09:30:00-03:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Boulder Semi-final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-09-12T08:00:00-03:00",
+          "ends_at": "2026-09-12T09:30:00-03:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Boulder Final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "final",
+          "starts_at": "2026-09-12T08:00:00-03:00",
+          "ends_at": "2026-09-12T09:30:00-03:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        }
+      ]
+    },
+    {
+      "id": 1527,
+      "league_name": "World Cups and World Championships",
+      "season": 2026,
+      "name": "World Climbing Series Chongqing 2026",
+      "slug": "world-climbing-series-chongqing-2026",
+      "country": "CHN",
+      "country_name": "China",
+      "location": "Chongqing",
+      "site_url": "https://ifsc.stream/season/2026/event/world-climbing-series-chongqing-2026-1527/",
+      "infosheet_url": "https://ifsc.results.info/events/1527/infosheet",
+      "event_url": "https://www.worldclimbing.com/events/world-climbing-series-chongqing-2026",
+      "tickets": {
+        "summary": "Tickets are required for all rounds. The ticket purchasing website will be published at a later stage. Registered World Climbing athletes and team officials do not need to purchase tickets. Accreditation is required to access the event.",
+        "purchase_url": ""
+      },
+      "disciplines": [
+        "speed"
+      ],
+      "starts_at": "2026-09-18T12:15:00+08:00",
+      "ends_at": "2026-09-20T20:00:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "rounds": [
+        {
+          "name": "Women's Speed Qualification",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-09-18T12:15:00+08:00",
+          "ends_at": "2026-09-18T13:24:00+08:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/FTYJvGgdnxg",
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Speed Qualification",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-09-18T14:00:00+08:00",
+          "ends_at": "2026-09-18T15:48:00+08:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/wk1QkDXr25s",
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's & Women's Speed Final",
+          "categories": [
+            "women",
+            "men"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "final",
+          "starts_at": "2026-09-19T19:30:00+08:00",
+          "ends_at": "2026-09-19T20:57:00+08:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/_TQCZF3PTpM",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Women's Speed Relay Qualification",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-09-20T10:45:00+08:00",
+          "ends_at": "2026-09-20T11:11:00+08:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/d5QI7eVvGUc",
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's & Women's Speed Relay Qualification",
+          "categories": [
+            "men",
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-09-20T12:30:00+08:00",
+          "ends_at": "2026-09-20T13:18:00+08:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/cj7fjGi9Y7k",
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's & Women's Speed Relay Final",
+          "categories": [
+            "men",
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "final",
+          "starts_at": "2026-09-20T20:00:00+08:00",
+          "ends_at": "2026-09-20T21:35:00+08:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/S96QhexSFgM",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1490,
+      "league_name": "Games",
+      "season": 2026,
+      "name": "Asian Games Aichi-Nagoya 2026",
+      "slug": "asian-games-aichi-nagoya-2026",
+      "country": "JPN",
+      "country_name": "Japan",
+      "location": "Nagoya",
+      "site_url": "https://ifsc.stream/season/2026/event/asian-games-aichi-nagoya-2026-1490/",
+      "infosheet_url": null,
+      "event_url": "https://www.worldclimbing.com/events/asian-games-aichi-nagoya-2026",
+      "tickets": {
+        "summary": "",
+        "purchase_url": ""
+      },
+      "disciplines": [
+        "lead",
+        "speed",
+        "boulder"
+      ],
+      "starts_at": "2026-09-19T08:00:00+09:00",
+      "ends_at": "2026-10-04T16:00:00+09:00",
+      "timezone": "Asia/Tokyo",
+      "rounds": [
+        {
+          "name": "Men's Lead Qualification",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-09-19T08:00:00+09:00",
+          "ends_at": "2026-09-19T09:30:00+09:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Lead Semi-final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-09-19T08:00:00+09:00",
+          "ends_at": "2026-09-19T09:30:00+09:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Lead Final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "final",
+          "starts_at": "2026-09-19T08:00:00+09:00",
+          "ends_at": "2026-09-19T09:30:00+09:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Speed Qualification",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-09-19T08:00:00+09:00",
+          "ends_at": "2026-09-19T09:30:00+09:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Speed Semi-final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-09-19T08:00:00+09:00",
+          "ends_at": "2026-09-19T09:30:00+09:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Speed Final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "final",
+          "starts_at": "2026-09-19T08:00:00+09:00",
+          "ends_at": "2026-09-19T09:30:00+09:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Boulder Qualification",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-09-19T08:00:00+09:00",
+          "ends_at": "2026-09-19T09:30:00+09:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Boulder Semi-final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-09-19T08:00:00+09:00",
+          "ends_at": "2026-09-19T09:30:00+09:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Boulder Final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "final",
+          "starts_at": "2026-09-19T08:00:00+09:00",
+          "ends_at": "2026-09-19T09:30:00+09:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Lead Qualification",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-09-19T08:00:00+09:00",
+          "ends_at": "2026-09-19T09:30:00+09:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Lead Semi-final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-09-19T08:00:00+09:00",
+          "ends_at": "2026-09-19T09:30:00+09:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Lead Final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "final",
+          "starts_at": "2026-09-19T08:00:00+09:00",
+          "ends_at": "2026-09-19T09:30:00+09:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Speed Qualification",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-09-19T08:00:00+09:00",
+          "ends_at": "2026-09-19T09:30:00+09:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Speed Semi-final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-09-19T08:00:00+09:00",
+          "ends_at": "2026-09-19T09:30:00+09:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Speed Final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "final",
+          "starts_at": "2026-09-19T08:00:00+09:00",
+          "ends_at": "2026-09-19T09:30:00+09:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Boulder Qualification",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-09-19T08:00:00+09:00",
+          "ends_at": "2026-09-19T09:30:00+09:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Boulder Semi-final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-09-19T08:00:00+09:00",
+          "ends_at": "2026-09-19T09:30:00+09:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Boulder Final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "final",
+          "starts_at": "2026-09-19T08:00:00+09:00",
+          "ends_at": "2026-09-19T09:30:00+09:00",
+          "schedule_status": "estimated",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        }
+      ]
+    },
+    {
+      "id": 1488,
+      "league_name": "World Cups and World Championships",
+      "season": 2026,
+      "name": "World Climbing Series Salt Lake City 2026",
+      "slug": "world-climbing-series-salt-lake-city-2026",
+      "country": "USA",
+      "country_name": "United States",
+      "location": "Salt Lake City",
+      "site_url": "https://ifsc.stream/season/2026/event/world-climbing-series-salt-lake-city-2026-1488/",
+      "infosheet_url": "https://ifsc.results.info/events/1488/infosheet",
+      "event_url": "https://www.worldclimbing.com/events/world-climbing-series-salt-lake-city-2026",
+      "tickets": {
+        "summary": "Tickets were scheduled for release on Monday, August 3, 2026. Tickets are required for all competition rounds. Registered World Climbing athletes and team officials do not need to purchase tickets but accreditation is required for venue access. Spectators are subject to random bag checks. No outside food or drink is allowed except sealed water bottles or empty insulated or Nalgene style bottles. Wheelchair accessible seating requires check in at the spectator entrance and will be escorted to designated seating. Parking is available adjacent to Smith's Ballpark on a first come, first served basis.",
+        "purchase_url": ""
+      },
+      "disciplines": [
+        "boulder"
+      ],
+      "starts_at": "2026-10-16T09:00:00-06:00",
+      "ends_at": "2026-10-18T19:00:00-06:00",
+      "timezone": "America/Denver",
+      "rounds": [
+        {
+          "name": "Men's Boulder Qualification",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-10-16T09:00:00-06:00",
+          "ends_at": "2026-10-16T13:30:00-06:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Boulder Qualification",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-10-16T15:30:00-06:00",
+          "ends_at": "2026-10-16T21:45:00-06:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Boulder Semi-Final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-10-17T10:00:00-06:00",
+          "ends_at": "2026-10-17T12:51:00-06:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/McRglibrbXE",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Men's Boulder Final",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "final",
+          "starts_at": "2026-10-17T19:00:00-06:00",
+          "ends_at": "2026-10-17T21:33:00-06:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/KFJSn6Nibqc",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Women's Boulder Semi-Final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-10-18T10:00:00-06:00",
+          "ends_at": "2026-10-18T12:58:00-06:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/HYjzawR-nK8",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Women's Boulder Final",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "boulder"
+          ],
+          "kind": "final",
+          "starts_at": "2026-10-18T19:00:00-06:00",
+          "ends_at": "2026-10-18T21:20:00-06:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/E7LO-FbOOFE",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1489,
+      "league_name": "World Cups and World Championships",
+      "season": 2026,
+      "name": "World Climbing Series Santiago 2026",
+      "slug": "world-climbing-series-santiago-2026",
+      "country": "CHI",
+      "country_name": "Chile",
+      "location": "Santiago",
+      "site_url": "https://ifsc.stream/season/2026/event/world-climbing-series-santiago-2026-1489/",
+      "infosheet_url": "https://ifsc.results.info/events/1489/infosheet",
+      "event_url": "https://www.worldclimbing.com/events/world-climbing-series-santiago-2026",
+      "tickets": {
+        "summary": "Tickets are available from the official ticketing provider. Prices and conditions are to be confirmed. Check the official event ticketing page for details and updates.",
+        "purchase_url": "https://www.passline.com/sitio/world-climbing-series-santiago-2026"
+      },
+      "disciplines": [
+        "speed",
+        "lead"
+      ],
+      "starts_at": "2026-10-23T09:00:00-03:00",
+      "ends_at": "2026-10-25T18:00:00-03:00",
+      "timezone": "America/Santiago",
+      "rounds": [
+        {
+          "name": "Women's Lead Qualification",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-10-23T09:00:00-03:00",
+          "ends_at": "2026-10-23T13:00:00-03:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Speed Qualification",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-10-23T17:20:00-03:00",
+          "ends_at": "2026-10-23T18:22:00-03:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/OX46WVAPtzw",
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Women's Speed Qualification",
+          "categories": [
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-10-23T19:50:00-03:00",
+          "ends_at": "2026-10-23T20:46:00-03:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/czbbNNCySJI",
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's Lead Qualification",
+          "categories": [
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-10-24T09:00:00-03:00",
+          "ends_at": "2026-10-24T13:30:00-03:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's & Women's Speed Final",
+          "categories": [
+            "men",
+            "women"
+          ],
+          "disciplines": [
+            "speed"
+          ],
+          "kind": "final",
+          "starts_at": "2026-10-24T18:00:00-03:00",
+          "ends_at": "2026-10-24T19:54:00-03:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/B_BprFRT-DA",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Men's & Women's Lead Semi-Final",
+          "categories": [
+            "men",
+            "women"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "semi-final",
+          "starts_at": "2026-10-25T10:00:00-03:00",
+          "ends_at": "2026-10-25T12:36:00-03:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/N0_hEyRgWuk",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        },
+        {
+          "name": "Men's & Women's Lead Final",
+          "categories": [
+            "men",
+            "women"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "final",
+          "starts_at": "2026-10-25T18:00:00-03:00",
+          "ends_at": "2026-10-25T20:47:00-03:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/DmfiYuZ7PMg",
+          "stream_blocked_regions": [
+            "AD",
+            "AL",
+            "AM",
+            "AT",
+            "AZ",
+            "BA",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IS",
+            "IT",
+            "KG",
+            "KZ",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TJ",
+            "TM",
+            "TR",
+            "TW",
+            "UA",
+            "UZ",
+            "VA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1521,
+      "league_name": "IFSC Paraclimbing",
+      "season": 2026,
+      "name": "World Climbing Para Series Gunsan 2026",
+      "slug": "world-climbing-para-series-gunsan-2026",
+      "country": "KOR",
+      "country_name": "South Korea",
+      "location": "Gunsan",
+      "site_url": "https://ifsc.stream/season/2026/event/world-climbing-para-series-gunsan-2026-1521/",
+      "infosheet_url": "https://ifsc.results.info/events/1521/infosheet",
+      "event_url": "https://www.worldclimbing.com/events/world-climbing-para-series-gunsan-2026",
+      "tickets": {
+        "summary": "Entry is free for all Para Climbing competitions including Qualification and Final. No tickets are required.",
+        "purchase_url": ""
+      },
+      "disciplines": [
+        "lead"
+      ],
+      "starts_at": "2026-10-29T09:00:00+09:00",
+      "ends_at": "2026-10-30T15:00:00+09:00",
+      "timezone": "Asia/Seoul",
+      "rounds": [
+        {
+          "name": "Men's & Women's Lead Qualification",
+          "categories": [
+            "women",
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-10-29T09:00:00+09:00",
+          "ends_at": "2026-10-29T10:30:00+09:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's & Women's Lead Final",
+          "categories": [
+            "women",
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "final",
+          "starts_at": "2026-10-30T15:00:00+09:00",
+          "ends_at": "2026-10-30T20:23:00+09:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/myJVyawRtSU",
+          "stream_blocked_regions": []
+        }
+      ]
+    },
+    {
+      "id": 1540,
+      "league_name": "IFSC Paraclimbing",
+      "season": 2026,
+      "name": "World Climbing Para Series Fukuoka 2026",
+      "slug": "world-climbing-para-series-fukuoka-2026",
+      "country": "JPN",
+      "country_name": "Japan",
+      "location": "Fukuoka",
+      "site_url": "https://ifsc.stream/season/2026/event/world-climbing-para-series-fukuoka-2026-1540/",
+      "infosheet_url": "https://ifsc.results.info/events/1540/infosheet",
+      "event_url": "https://www.worldclimbing.com/events/world-climbing-para-series-fukuoka-2026",
+      "tickets": {
+        "summary": "Tickets are required for Para Series Qualification and Para Series Final. Ticket sales start 10 October 2026 at 10:00 JST. Registered athletes and team officials do not need to purchase tickets but accreditation is required for entry. Venue capacity is limited and entry will be managed on a first come first served basis.",
+        "purchase_url": "https://eplus.jp/sf/word/0000067702"
+      },
+      "disciplines": [
+        "lead"
+      ],
+      "starts_at": "2026-11-05T09:00:00+09:00",
+      "ends_at": "2026-11-06T10:00:00+09:00",
+      "timezone": "Asia/Tokyo",
+      "rounds": [
+        {
+          "name": "Men's & Women's Lead Qualification",
+          "categories": [
+            "women",
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-11-05T09:00:00+09:00",
+          "ends_at": "2026-11-05T14:00:00+09:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's & Women's Lead Qualification",
+          "categories": [
+            "women",
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "qualification",
+          "starts_at": "2026-11-05T16:30:00+09:00",
+          "ends_at": "2026-11-05T21:30:00+09:00",
+          "schedule_status": "provisional",
+          "stream_url": null,
+          "stream_blocked_regions": []
+        },
+        {
+          "name": "Men's & Women's Lead Final",
+          "categories": [
+            "women",
+            "men"
+          ],
+          "disciplines": [
+            "lead"
+          ],
+          "kind": "final",
+          "starts_at": "2026-11-06T10:00:00+09:00",
+          "ends_at": "2026-11-06T16:04:00+09:00",
+          "schedule_status": "confirmed",
+          "stream_url": "https://youtu.be/dycmMkN9I4w",
+          "stream_blocked_regions": []
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "updated_at": "2026-11-06T10:18:19+00:00",
+    "generated_by": "https://github.com/sportclimbing/ifsc-calendar"
+  }
+}

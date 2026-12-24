@@ -22,6 +22,8 @@
 - **Seasons**: every season since 2020, filtered by Boulder, Lead, Speed or Para and grouped by series (World Climbing Series, Para Series, each Games).
 - **Events**: one row per competition day, with a sharp backdrop from the event's streams.
 - **Player**: scrubbing with preview thumbnails, quality, audio language (English by default), captions, speed, resume, "Start over", up-next countdown.
+- **Sharper replays**: YouTube's high-bitrate 1080p where a replay has it, used automatically when your connection keeps up.
+- **AV1**: automatic on devices with a hardware decoder; a software decoder on others, such as the NVIDIA SHIELD (off by default, turn on *AV1 (software)* in the player settings).
 - **Smooth on modest hardware**: VP9 up to 4K60, frame-rate matching (50 fps broadcasts at 50 Hz), a large buffer, quick recovery from stalls.
 - **D-pad first**: full remote control, sensible Back behaviour everywhere.
 - **Private**: no ads, no tracking. Signing in to YouTube is optional, only for networks YouTube flags as bots.
@@ -101,6 +103,7 @@ You can support his work too: [buymeacoffee.com/nicoswd](https://buymeacoffee.co
 
 - Competition calendar: [sportclimbing/ifsc-calendar](https://github.com/sportclimbing/ifsc-calendar) by Nico (nicoswd), MIT License.
 - Playback engine: [SmartTube](https://github.com/yuliskov/SmartTube) by Yuriy Liskov (yuliskov), MIT License, used unmodified as a git submodule.
+- AV1 software decoder: [dav1d](https://code.videolan.org/videolan/dav1d) by VideoLAN and the dav1d authors, BSD 2-Clause License.
 - ExoPlayer, Jetpack Compose and Compose for TV, Kotlin, OkHttp, Retrofit, Gson, RxJava, Inter and others: see [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt). The app's Info screen lists them too.
 
 ## Building

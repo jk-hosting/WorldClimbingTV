@@ -68,7 +68,6 @@ import kotlinx.coroutines.launch
 
 private const val SUPPORT_URL = "https://buymeacoffee.com/JKHosting"
 private const val CALENDAR_SUPPORT_URL = "https://buymeacoffee.com/nicoswd"
-private const val SOURCE_URL = "https://github.com/jk-hosting/WorldClimbingTV"
 
 private data class Credit(val name: String, val detail: String, val license: String)
 
@@ -214,30 +213,19 @@ fun InfoScreen() {
                 }
             }
 
-            // Support and source: QR codes for the phone camera.
-            Column(Modifier.width(300.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            // Support: QR codes for the phone camera.
+            Column(Modifier.width(300.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
                 SupportCard(
                     title = "Support this app",
                     caption = "buymeacoffee.com/JKHosting",
                     url = SUPPORT_URL,
-                    modifier = Modifier.fillMaxWidth(),
                 )
-                Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                    SupportCard(
-                        title = "The calendar",
-                        caption = "buymeacoffee.com/nicoswd",
-                        url = CALENDAR_SUPPORT_URL,
-                        small = true,
-                        modifier = Modifier.weight(1f),
-                    )
-                    SupportCard(
-                        title = "Source code",
-                        caption = "github.com/jk-hosting/WorldClimbingTV",
-                        url = SOURCE_URL,
-                        small = true,
-                        modifier = Modifier.weight(1f),
-                    )
-                }
+                SupportCard(
+                    title = "Support the calendar",
+                    caption = "buymeacoffee.com/nicoswd",
+                    url = CALENDAR_SUPPORT_URL,
+                    small = true,
+                )
             }
         }
     }
@@ -403,29 +391,20 @@ private fun Body(text: String) {
 
 @OptIn(ExperimentalTvMaterial3Api::class)
 @Composable
-private fun SupportCard(title: String, caption: String, url: String, small: Boolean = false, modifier: Modifier = Modifier) {
+private fun SupportCard(title: String, caption: String, url: String, small: Boolean = false) {
     Column(
-        modifier
+        Modifier
+            .fillMaxWidth()
             .clip(RoundedCornerShape(16.dp))
             .background(Color(0xFF121419))
-            .padding(if (small) 12.dp else 16.dp),
+            .padding(18.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
-        Text(
-            title,
-            style = if (small) MaterialTheme.typography.labelLarge else MaterialTheme.typography.titleSmall,
-            fontWeight = FontWeight.Bold,
-            color = Color.White,
-        )
-        Spacer(Modifier.height(if (small) 8.dp else 10.dp))
-        QrImage(url, Modifier.size(if (small) 96.dp else 140.dp))
-        Spacer(Modifier.height(8.dp))
-        Text(
-            caption,
-            style = if (small) MaterialTheme.typography.labelSmall else MaterialTheme.typography.labelMedium,
-            color = Accent,
-            textAlign = androidx.compose.ui.text.style.TextAlign.Center,
-        )
+        Text(title, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = Color.White)
+        Spacer(Modifier.height(12.dp))
+        QrImage(url, Modifier.size(if (small) 120.dp else 180.dp))
+        Spacer(Modifier.height(10.dp))
+        Text(caption, style = MaterialTheme.typography.labelMedium, color = Accent)
         if (!small) {
             Text(
                 "Scan with your phone camera",
